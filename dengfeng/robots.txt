@@ -1,0 +1,4 @@
+# GitHub Pages 站点（caohongw.github.io/zr-sites），允许抓取
+User-agent: *
+Allow: /
+Sitemap: https://caohongw.github.io/zr-sites/dengfeng/sitemap.xml
