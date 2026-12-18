@@ -10,3 +10,10 @@ desktop.ini
 # 编辑器临时文件
 *.log
 *.tmp
+
+# SSH 私钥/凭据（绝不能进公开仓库；私钥原件在 ~/.ssh，备份在仓库外）
+.ssh/
+id_ed25519
+id_ed25519.pub
+*.pem
+*.key
