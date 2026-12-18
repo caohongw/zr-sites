@@ -1,0 +1,12 @@
+# 部署缓存与自定义域名（不进公开仓库）
+.surge/
+CNAME
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器临时文件
+*.log
+*.tmp

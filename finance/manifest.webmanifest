@@ -1,0 +1,17 @@
+{
+  "name": "中睿盛世财税通",
+  "short_name": "财税通",
+  "description": "中睿盛世财税通 V2.0 单机版财税系统：凭证、账簿、报表在本机离线运行，数据不出设备。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f4f9",
+  "theme_color": "#1e5eff",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

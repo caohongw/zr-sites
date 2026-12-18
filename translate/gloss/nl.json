@@ -1,0 +1,386 @@
+{
+ "pair": "zh+en|nl",
+ "terms": [
+  {
+   "zh": "发票",
+   "en": "invoice",
+   "nl": "factuur"
+  },
+  {
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "nl": "handelsfactuur"
+  },
+  {
+   "zh": "付款",
+   "en": "payment",
+   "nl": "betaling"
+  },
+  {
+   "zh": "付款条件",
+   "en": "payment terms",
+   "nl": "betalingsvoorwaarden"
+  },
+  {
+   "zh": "预付款",
+   "en": "advance payment",
+   "nl": "vooruitbetaling"
+  },
+  {
+   "zh": "合同",
+   "en": "contract",
+   "nl": "contract"
+  },
+  {
+   "zh": "报价",
+   "en": "quotation",
+   "nl": "offerte"
+  },
+  {
+   "zh": "报价单",
+   "en": "quotation sheet",
+   "nl": "offerteblad"
+  },
+  {
+   "zh": "报价有效期",
+   "en": "quotation validity",
+   "nl": "geldigheid van de offerte"
+  },
+  {
+   "zh": "议价",
+   "en": "price negotiation",
+   "nl": "prijsonderhandeling"
+  },
+  {
+   "zh": "折扣",
+   "en": "discount",
+   "nl": "korting"
+  },
+  {
+   "zh": "佣金",
+   "en": "commission",
+   "nl": "commissie"
+  },
+  {
+   "zh": "订单",
+   "en": "order",
+   "nl": "bestelling"
+  },
+  {
+   "zh": "采购订单",
+   "en": "purchase order",
+   "nl": "inkooporder"
+  },
+  {
+   "zh": "交货",
+   "en": "delivery",
+   "nl": "levering"
+  },
+  {
+   "zh": "交货期",
+   "en": "delivery date",
+   "nl": "leverdatum"
+  },
+  {
+   "zh": "发货",
+   "en": "shipment",
+   "nl": "verzending"
+  },
+  {
+   "zh": "到货",
+   "en": "arrival",
+   "nl": "aankomst"
+  },
+  {
+   "zh": "供应商",
+   "en": "supplier",
+   "nl": "leverancier"
+  },
+  {
+   "zh": "客户",
+   "en": "customer",
+   "nl": "klant"
+  },
+  {
+   "zh": "独家代理",
+   "en": "exclusive agent",
+   "nl": "exclusieve agent"
+  },
+  {
+   "zh": "季度",
+   "en": "quarter",
+   "nl": "kwartaal"
+  },
+  {
+   "zh": "提交",
+   "en": "submit",
+   "nl": "indienen"
+  },
+  {
+   "zh": "延迟",
+   "en": "delay",
+   "nl": "vertraging"
+  },
+  {
+   "zh": "增值税",
+   "en": "VAT",
+   "nl": "btw"
+  },
+  {
+   "zh": "总额",
+   "en": "total amount",
+   "nl": "totaalbedrag"
+  },
+  {
+   "zh": "汇率",
+   "en": "exchange rate",
+   "nl": "wisselkoers"
+  },
+  {
+   "zh": "结算",
+   "en": "settlement",
+   "nl": "afrekening"
+  },
+  {
+   "zh": "账期",
+   "en": "payment term",
+   "nl": "betalingstermijn"
+  },
+  {
+   "zh": "逾期",
+   "en": "overdue",
+   "nl": "achterstallig"
+  },
+  {
+   "zh": "违约金",
+   "en": "penalty",
+   "nl": "boete"
+  },
+  {
+   "zh": "索赔",
+   "en": "claim",
+   "nl": "claim"
+  },
+  {
+   "zh": "库存",
+   "en": "inventory",
+   "nl": "voorraad"
+  },
+  {
+   "zh": "仓储",
+   "en": "warehouse",
+   "nl": "magazijn"
+  },
+  {
+   "zh": "物流",
+   "en": "logistics",
+   "nl": "logistiek"
+  },
+  {
+   "zh": "运费",
+   "en": "freight",
+   "nl": "vracht"
+  },
+  {
+   "zh": "海运",
+   "en": "sea freight",
+   "nl": "zeevervoer"
+  },
+  {
+   "zh": "空运",
+   "en": "air freight",
+   "nl": "luchtvracht"
+  },
+  {
+   "zh": "集装箱",
+   "en": "container",
+   "nl": "container"
+  },
+  {
+   "zh": "托盘",
+   "en": "pallet",
+   "nl": "pallet"
+  },
+  {
+   "zh": "装箱单",
+   "en": "packing list",
+   "nl": "paklijst"
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading",
+   "nl": "cognossement"
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "nl": "certificaat van oorsprong"
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit",
+   "nl": "kredietbrief"
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty",
+   "nl": "douanerechten"
+  },
+  {
+   "zh": "报关",
+   "en": "customs declaration",
+   "nl": "douaneaangifte"
+  },
+  {
+   "zh": "清关",
+   "en": "customs clearance",
+   "nl": "douaneafhandeling"
+  },
+  {
+   "zh": "快递",
+   "en": "express delivery",
+   "nl": "expresbezorging"
+  },
+  {
+   "zh": "保修",
+   "en": "warranty",
+   "nl": "garantie"
+  },
+  {
+   "zh": "售后",
+   "en": "after-sales service",
+   "nl": "klantenservice na verkoop"
+  },
+  {
+   "zh": "退款",
+   "en": "refund",
+   "nl": "terugbetaling"
+  },
+  {
+   "zh": "退货",
+   "en": "return",
+   "nl": "retour"
+  },
+  {
+   "zh": "批发",
+   "en": "wholesale",
+   "nl": "groothandel"
+  },
+  {
+   "zh": "零售",
+   "en": "retail",
+   "nl": "detailhandel"
+  },
+  {
+   "zh": "利润",
+   "en": "profit",
+   "nl": "winst"
+  },
+  {
+   "zh": "成本",
+   "en": "cost",
+   "nl": "kosten"
+  },
+  {
+   "zh": "预算",
+   "en": "budget",
+   "nl": "budget"
+  },
+  {
+   "zh": "质检",
+   "en": "quality inspection",
+   "nl": "kwaliteitscontrole"
+  },
+  {
+   "zh": "合格证",
+   "en": "certificate of conformity",
+   "nl": "conformiteitscertificaat"
+  },
+  {
+   "zh": "次品",
+   "en": "defective product",
+   "nl": "afgekeurd product"
+  },
+  {
+   "zh": "规格",
+   "en": "specification",
+   "nl": "specificatie"
+  },
+  {
+   "zh": "型号",
+   "en": "model",
+   "nl": "model"
+  },
+  {
+   "zh": "样品",
+   "en": "sample",
+   "nl": "monster"
+  },
+  {
+   "zh": "包装",
+   "en": "packaging",
+   "nl": "verpakking"
+  },
+  {
+   "zh": "说明书",
+   "en": "instructions",
+   "nl": "handleiding"
+  },
+  {
+   "zh": "保质期",
+   "en": "shelf life",
+   "nl": "houdbaarheid"
+  },
+  {
+   "zh": "生产批号",
+   "en": "batch number",
+   "nl": "partijnummer"
+  },
+  {
+   "zh": "机场",
+   "en": "airport",
+   "nl": "luchthaven"
+  },
+  {
+   "zh": "酒店",
+   "en": "hotel",
+   "nl": "hotel"
+  },
+  {
+   "zh": "预约",
+   "en": "reservation",
+   "nl": "reservering"
+  },
+  {
+   "zh": "收据",
+   "en": "receipt",
+   "nl": "bon"
+  },
+  {
+   "zh": "药店",
+   "en": "pharmacy",
+   "nl": "apotheek"
+  },
+  {
+   "zh": "医院",
+   "en": "hospital",
+   "nl": "ziekenhuis"
+  },
+  {
+   "zh": "处方",
+   "en": "prescription",
+   "nl": "recept"
+  },
+  {
+   "zh": "保险",
+   "en": "insurance",
+   "nl": "verzekering"
+  },
+  {
+   "zh": "现金",
+   "en": "cash",
+   "nl": "contant geld"
+  }
+ ],
+ "postfix": []
+}

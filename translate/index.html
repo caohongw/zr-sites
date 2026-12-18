@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+/* iOS 兼容补丁：无 COOP/COEP 的静态站（surge）上，new WebAssembly.Memory({shared:true}) 在
+   iOS Safari 必抛 RangeError，ORT 的运行时探测会因此整条链路失败（no available backend found）。
+   这里在加载任何 vendor JS 之前把 shared 请求降级为非共享内存，最大页数收到 1GB 以内。 */
+(function () {
+  var Orig = WebAssembly.Memory;
+  if (!Orig) return;
+  function M(desc) {
+    if (desc && desc.shared) {
+      var d = { initial: desc.initial || 0, maximum: Math.min(desc.maximum || 16384, 16384) };
+      if (d.maximum < d.initial) d.maximum = d.initial;
+      return new Orig(d);
+    }
+    return new Orig(desc);
+  }
+  M.prototype = Orig.prototype;
+  try { WebAssembly.Memory = M; window.__zrMemDowngrade = true; } catch (e) {}
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中睿盛世 离线翻译</title>
+<meta name="description" content="中睿盛世离线翻译 iOS 版（PWA）：13 语种离线互译，模型在手机本机，断网可用，原文不出手机。">
+<meta name="keywords" content="离线翻译,离线翻译App,手机翻译,断网翻译,多语种互译,语音翻译,中睿盛世,翻译PWA">
+<link rel="canonical" href="https://zr-translate.surge.sh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="中睿盛世 离线翻译">
+<meta property="og:description" content="中睿盛世离线翻译 iOS 版（PWA）：13 语种离线互译，模型在手机本机，断网可用，原文不出手机。">
+<meta property="og:url" content="https://zr-translate.surge.sh/">
+<meta name="theme-color" content="#0b6b3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="离线翻译">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<style>
+  :root{
+    --bg:#f5f7f6; --card:#fff; --ink:#14201b; --muted:#6b7a73;
+    --brand:#0b6b3a; --brand-2:#12864a; --line:#e2e8e4; --warn:#b45309; --err:#b91c1c;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    display:flex; flex-direction:column; min-height:100%;
+  }
+  header{
+    background:linear-gradient(160deg,var(--brand),var(--brand-2)); color:#fff;
+    padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;
+  }
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{width:34px;height:34px;border-radius:9px;background:#fff}
+  .brand h1{margin:0;font-size:17px;font-weight:600;letter-spacing:.3px}
+  .brand p{margin:2px 0 0;font-size:12px;opacity:.85}
+  main{flex:1;width:100%;max-width:720px;margin:0 auto;padding:14px 14px calc(18px + var(--safe-b))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+  .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  select,button,textarea{font:inherit;color:inherit}
+  select{
+    flex:1;min-width:0;appearance:none;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;
+  }
+  .swap{border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:42px;font-size:17px}
+  textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;
+    min-height:120px;resize:vertical;line-height:1.6;
+  }
+  .btn{
+    border:0;border-radius:11px;padding:12px 16px;font-weight:600;letter-spacing:.2px;
+    background:var(--brand);color:#fff;width:100%;
+  }
+  .btn:disabled{opacity:.5}
+  .btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+  .out{
+    white-space:pre-wrap;word-break:break-word;min-height:52px;font-size:17px;line-height:1.65;
+  }
+  .hint{font-size:12.5px;color:var(--muted)}
+  .status{font-size:12.5px;color:var(--muted);margin-top:8px;min-height:18px}
+  .bar{height:4px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px;display:none}
+  .bar>i{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+  .tag{font-size:11.5px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .tag.ok{color:var(--brand);border-color:#bfe3cd;background:#f1faf4}
+  .tag.warn{color:var(--warn);border-color:#f3d7b3;background:#fff8ef}
+  footer{font-size:11.5px;color:var(--muted);text-align:center;padding:6px 16px calc(10px + var(--safe-b))}
+  /* 授权门 */
+  #gate{position:fixed;top:0;left:0;width:100%;height:100%;z-index:99;background:var(--bg);
+        display:flex;align-items:center;justify-content:center;padding:24px}
+  #gate .box{width:100%;max-width:340px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+  #gate h2{margin:0 0 4px;font-size:17px}
+  #gate input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0 10px}
+  #gateErr{color:var(--err);font-size:13px;min-height:18px}
+  .hide{display:none!important}
+  .wm{font-size:11px;color:#9aa8a1;text-align:right;margin-top:10px;min-height:14px;letter-spacing:.2px}
+  /* iOS 安装引导条 */
+  #a2hs{position:fixed;left:12px;right:12px;bottom:calc(12px + var(--safe-b));z-index:50;
+        background:#14201b;color:#fff;border-radius:12px;padding:12px 14px;font-size:13px;display:none}
+  #a2hs b{color:#8ce0ae}
+  #a2hs button{background:none;border:0;color:#9fb3a8;font-size:13px;margin-left:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="./icons/icon-192.png" alt="">
+    <div>
+      <h1>中睿盛世 离线翻译</h1>
+      <p>iOS 版 · PWA · 13 语种本机离线，原文不出手机</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="row">
+      <select id="src" aria-label="源语言">
+        <option value="auto">自动识别</option>
+        <option value="zho_Hans">普通话 Chinese (Simplified)</option>
+        <option value="eng_Latn">英语 English</option>
+      </select>
+      <button class="swap" id="swap" title="互换语言">⇄</button>
+      <select id="dst" aria-label="目标语言">
+        <option value="eng_Latn">英语 English</option>
+        <option value="zho_Hans">普通话 Chinese (Simplified)</option>
+      </select>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <span class="tag" id="pairTag">中 → 英</span>
+      <span class="tag" id="stateTag">模型未加载</span>
+      <span class="tag" id="netTag">—</span>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn ghost" id="langMode" style="flex:0 0 88px;font-size:13px;padding:8px 6px">→ 译文</button>
+      <input id="langFind" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+        placeholder="输汉字找语言：日语 / 韩语 / 阿拉伯…"
+        style="flex:1;min-width:0;margin-left:8px;padding:9px 12px;border:1px solid #d5dad7;border-radius:10px;font-size:15px;background:#fff">
+    </div>
+    <div id="langHits" style="display:none;margin-top:8px;line-height:1.6"></div>
+  </section>
+
+  <section class="card">
+    <textarea id="input" placeholder="在这里输入要翻译的原文…" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="go">翻译</button>
+      <button class="btn ghost" id="mic" style="flex:0 0 96px;margin-left:8px;-webkit-user-select:none;user-select:none;touch-action:none">按住说</button>
+    </div>
+    <div class="bar" id="bar"><i></i></div>
+    <div class="status" id="status">本机离线翻译：选好语种、输入原文、「翻译」即可，断网照常。语音输入需云端服务在线，当前离线版请用键盘输入。</div>
+  </section>
+
+  <section class="card" id="outCard">
+    <div class="row" style="align-items:center;margin-bottom:6px">
+      <b style="flex:1;font-size:13px">译文</b>
+      <span class="hint" style="margin:0;opacity:.7">结果就在这里</span>
+    </div>
+    <div class="out" id="out">—</div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn ghost" id="copy" style="flex:1">复制译文</button>
+      <button class="btn ghost" id="tts" style="flex:1">朗读</button>
+      <button class="btn ghost" id="clear" style="flex:1">清空</button>
+    </div>
+    <div class="wm" id="wm"></div>
+  </section>
+
+  <section class="card" id="diagCard">
+    <div class="row" style="align-items:center">
+      <b style="flex:1">售后诊断 · 出问题先点这里</b>
+      <span class="tag" id="diagVer">v1.0.52</span>
+    </div>
+    <div class="hint" style="margin-top:8px">
+      一次点完，自动分清是 ①手机自身没网 ②外网通但云端服务隧道不通 ③云端服务在但接口异常 ④只是慢。
+      结论连同每一步耗时、错误类型、屏上日志一起进报告，点「发到微信」一键发给售后。
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="diagRun" style="flex:1 1 100%">一键诊断</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn" id="diagShare" style="flex:1 1 62%">发到微信</button>
+      <button class="btn ghost" id="diagCopy" style="flex:0 0 auto">复制全文</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn ghost" id="diagExport" style="flex:1 1 50%">存成 txt</button>
+      <button class="btn ghost" id="diagClear" style="flex:1 1 50%;color:#b91c1c;border-color:#f0c4c4">清空</button>
+    </div>
+    <div class="hint" style="margin-top:8px">
+      <b>发日志给售后就点「发到微信」</b>：会弹出 iOS 分享面板，选「微信」→ 选联系人 / 文件传输助手即可；
+      面板里没有微信时用「复制全文」，到微信聊天框长按粘贴；售后要原始文件就点「存成 txt」（存到「文件 → 下载项」）。
+    </div>
+    <div class="hint" id="diagLine" style="margin-top:10px;opacity:.9">尚未诊断（点「一键诊断」，约 10–45 秒）</div>
+    <textarea id="diagOut" readonly placeholder="诊断结果会显示在这里，可长按全选后复制发给售后"
+      style="margin-top:8px;min-height:160px;font:11px/1.55 ui-monospace,Menlo,monospace;white-space:pre"></textarea>
+  </section>
+  <section class="card">
+    <details>
+      <summary class="hint" style="cursor:pointer"><b>使用说明（点开）</b></summary>
+      <div class="hint" style="margin-top:8px;line-height:1.75">
+        <b>1. 文字翻译</b>：粘贴或输入原文，点「翻译」。一次输入多句时逐句翻译，每句单独比对定稿库。<br>
+        <b>2. 按住说话</b>：按住按钮说完整一句/几句，<b>松手</b>才发送；录音最长 60 秒，按钮上会显示已录时长。识别出的原文会自动填进上方并开始翻译。<br>
+        <b>3. 语音输入（当前不可用）</b>：识别依赖云端服务在线，<b>离线版未开通</b>，点「按住说」会直接提示原因。请用键盘输入；需要语音识别请用安卓版（本机识别）。<br>
+        <b>4. 定稿库优先</b>：常用单证/物流/医疗整句（含“随货发出”“发出”“随货寄出”等说法）直接用标准译文，不经过模型，速度快且术语准；一字之差的识别错字（如“令计”）按相似度自动对齐。<br>
+        <b>5. 纯数字/符号</b>：价格、货号、电话这类无字母汉字的输入原样保留，不做翻译。<br>
+        <b>6. 离线包</b>：翻译全在本机完成（原文不出本机）。可离线互译 13 语种：中/英/法/德/西/俄/阿/越/意/荷/印尼/印地/日；其余语种需云端服务在线增强，当前未开通。
+      </div>
+    </details>
+  </section>
+
+  <section class="card" id="offCard">
+    <div class="row" style="align-items:center">
+      <div style="flex:1">
+        <div class="hint" style="margin:0"><b>离线包（纯离线版）</b>：翻译只在本机做，原文不出手机，不依赖在线服务。可离线互译 13 语种：中/英/法/德/西/俄/阿/越/意/荷/印尼/印地/日（韩可作原文经英语枢纽翻译；泰/葡暂未开通；日语已可双向：中→日经英语枢纽）。没有离线包的方向（如中→韩）会直接提示，不会卡住等网络。</div>
+        <div class="hint" id="offInfo" style="margin:4px 0 0;opacity:.8">状态：检查中…</div>
+      </div>
+      <button class="btn ghost" id="offBtn" style="flex:0 0 auto;margin-left:10px">下载离线包</button>
+    </div>
+  </section>
+
+
+  <section class="card">
+    <div class="hint" style="margin-bottom:8px"><b>拍照识别</b>（与安卓版同一入口）：拍照或选图 → 本机识别文字 → 自动填入原文框。</div>
+    <div class="row">
+      <button class="btn ghost" id="ocrCam" style="flex:1">拍照识别</button>
+      <button class="btn ghost" id="ocrPick" style="flex:1">相册选图</button>
+    </div>
+    <input id="ocrFileCam" type="file" accept="image/*" capture="environment" style="display:none">
+    <input id="ocrFile" type="file" accept="image/*" style="display:none">
+    <div class="bar" id="ocrBar"><i></i></div>
+    <div class="hint" style="margin-top:8px">图片不出设备：识别在本机完成（首次点用时加载约 3 MB 识别组件与 2 MB 中文模型，之后走缓存）。</div>
+  </section>
+
+  <section class="card">
+    <div class="hint" style="margin-bottom:8px"><b>急救指南</b>（与安卓版同一份内容，纯本地文本）：选一条即填入原文框，再点「翻译」。</div>
+    <div class="row">
+      <select id="guideSel" aria-label="急救指南">
+        <option value="">选择急救条目…</option>
+      </select>
+    </div>
+    <div class="hint" style="margin-top:8px">内容为通用急救常识，仅供现场参考，不能替代专业医疗急救。</div>
+  </section>
+
+  <section class="card">
+    <div class="hint">
+      <b>离线安装</b>：iPhone 用 Safari 打开本页 → 点底部「分享」→「添加到主屏幕」。
+      之后从桌面图标进入即为全屏应用；模型已缓存，断网也能翻译。
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn ghost" id="prewarm" style="flex:1">预下载本机模型</button>
+      <button class="btn ghost" id="check" style="flex:1">模型完整性自检</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn ghost" id="reset" style="flex:1">清除页面缓存</button>
+    <button class="btn ghost" id="resetPacks" style="flex:0 0 100%;margin-top:8px;color:#b91c1c">彻底清除离线包（需重下）</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  武汉中睿盛世教育科技发展有限责任公司 · iOS PWA v1.0.52（3 天试用）<br>
+  纯本机推理，不联网翻译；译文仅供参考，重要文书请人工复核。<br>
+  <a href="https://zr-policy.surge.sh/" target="_blank" rel="noopener">隐私政策与用户协议</a>
+</footer>
+
+<div id="a2hs">安装到主屏幕：Safari 底部 <b>分享</b> → <b>添加到主屏幕</b><button id="a2hsClose">知道了</button></div>
+
+<div id="gate">
+  <div class="box">
+    <h2>中睿盛世 离线翻译</h2>
+    <div class="dev">本机设备码 <b id="devCode">—</b> <button id="devCopy" type="button">复制</button></div>
+    <div id="paneLic"><textarea id="licInput" placeholder="粘贴 ZRL1. 开头的授权码" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea></div>
+    <div class="scanWrap" id="scanWrap">
+      <button class="scanBtn" id="scanOpen" type="button">扫二维码导入授权</button>
+      <div class="scanPane" id="scanPane" style="display:none">
+        <div class="scanRow">
+          <button type="button" id="scanCam">拍照识别</button>
+          <button type="button" id="scanPick">从相册选图</button>
+        </div>
+        <div class="scanTip" id="scanTip">把销售发来的二维码对准取景框拍一张，自动识别并填入授权码；也可以直接用系统相机扫码，会自动打开并填入。</div>
+        <input id="scanFileCam" type="file" accept="image/*" capture="environment" style="display:none">
+        <input id="scanFile" type="file" accept="image/*" style="display:none">
+      </div>
+    </div>
+    <div id="gateErr"></div>
+    <button class="btn" id="gateGo">进入</button>
+    <div class="hint" style="margin-top:10px">授权码与本机设备码绑定、到期自动失效；把上面的设备码报给销售即可申领，销售会发来一张二维码，用上面「扫二维码导入授权」拍照即可。<br>注意：设备码应长期不变；若每次打开都变，说明当前在无痕浏览或换了入口，请从主屏图标重新打开再报码。</div>
+  </div>
+</div>
+
+<style>
+  #gate .box .dev { font-size: 13px; color: #3d4f66; background: #eef3fa; border-radius: 8px; padding: 8px 10px; margin: 8px 0 12px; text-align: center; }
+  #gate .box .dev b { font-family: ui-monospace, Menlo, monospace; letter-spacing: 1px; color: #14325c; }
+  #gate .box .dev button { margin-left: 6px; font-size: 12px; padding: 2px 8px; border-radius: 6px; border: 1px solid #b9c9dd; background: #fff; color: #1f5aa8; }
+  #gate .box textarea { width: 100%; min-height: 84px; resize: vertical; border-radius: 8px; border: 1px solid #cfd9e6; background: #fbfcfe; color: #1b2430; padding: 10px; font-size: 12px; line-height: 1.45; word-break: break-all; font-family: ui-monospace, Menlo, monospace; }
+  #gate .box .scanWrap { margin-top: 10px; }
+  #gate .box .scanBtn { width: 100%; padding: 10px 0; border-radius: 8px; border: 1px dashed #9db6d6; background: #f7faff; color: #1f5aa8; font-size: 14px; font-weight: 600; }
+  #gate .box .scanPane { margin-top: 8px; border: 1px solid #e2eaf5; border-radius: 8px; padding: 10px; background: #fbfdff; }
+  #gate .box .scanRow { display: flex; gap: 8px; }
+  #gate .box .scanRow button { flex: 1; padding: 10px 0; border-radius: 8px; border: 1px solid #cfd9e6; background: #fff; color: #14325c; font-size: 14px; font-weight: 600; }
+  #gate .box .scanTip { margin-top: 8px; font-size: 11.5px; line-height: 1.5; color: #6b7d92; }
+</style>
+
+<script src="./lic.js"></script>
+<script src="./gate.js"></script>
+<script type="module" src="./app.js"></script>
+<script>
+/* 版本自愈：每次打开对比 version.json，变了就清 SW 缓存并重载一次。
+   解决「真机一直跑旧壳、强杀进程也不换」的问题（SW 是缓存优先）。 */
+(function () {
+  if (!('fetch' in window)) return;
+  fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(async function (j) {
+      if (!j || !j.build) return;
+      var seen = '';
+      try { seen = localStorage.getItem('zr_build_seen') || ''; } catch (e) {}
+      if (!seen) { try { localStorage.setItem('zr_build_seen', j.build); } catch (e) {} return; }
+      if (seen === j.build) return;
+      try { localStorage.setItem('zr_build_seen', j.build); } catch (e) {}
+      try { var ks = await caches.keys(); await Promise.all(ks.filter(function(k){return !/^(transformers|zr-ort|zr-llm|zr-model|webllm)/.test(k);}).map(function (k) { return caches.delete(k); })); } catch (e) {}
+      try { var rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(function (r) { return r.unregister(); })); } catch (e) {}
+      location.reload();
+    })
+    .catch(function () {});
+})();
+</script></body>
+</html>
+
+

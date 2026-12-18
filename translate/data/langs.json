@@ -1,0 +1,802 @@
+[
+  {
+    "code": "zho_Hans",
+    "name": "普通话 Chinese (Simplified)"
+  },
+  {
+    "code": "yue_Hant",
+    "name": "粤语 Cantonese"
+  },
+  {
+    "code": "eng_Latn",
+    "name": "英语 English"
+  },
+  {
+    "code": "ace_Arab",
+    "name": "亚齐语 Acehnese"
+  },
+  {
+    "code": "ace_Latn",
+    "name": "亚齐语（拉丁） Acehnese (Latin)"
+  },
+  {
+    "code": "acm_Arab",
+    "name": "美索不达米亚阿拉伯语 Mesopotamian Arabic"
+  },
+  {
+    "code": "acq_Arab",
+    "name": "塔伊兹-阿德尼阿拉伯语 Ta'izzi-Adeni Arabic"
+  },
+  {
+    "code": "aeb_Arab",
+    "name": "突尼斯阿拉伯语 Tunisian Arabic"
+  },
+  {
+    "code": "afr_Latn",
+    "name": "南非荷兰语 Afrikaans"
+  },
+  {
+    "code": "ajp_Arab",
+    "name": "东黎凡特阿拉伯语 Eastern Arabic (Levantine)"
+  },
+  {
+    "code": "aka_Latn",
+    "name": "阿肯语 Akan"
+  },
+  {
+    "code": "amh_Ethi",
+    "name": "阿姆哈拉语 Amharic"
+  },
+  {
+    "code": "apc_Arab",
+    "name": "北黎凡特阿拉伯语 North Levantine Arabic"
+  },
+  {
+    "code": "arb_Arab",
+    "name": "标准阿拉伯语 Modern Standard Arabic"
+  },
+  {
+    "code": "ars_Arab",
+    "name": "纳季德阿拉伯语 Najdi Arabic"
+  },
+  {
+    "code": "ary_Arab",
+    "name": "摩洛哥阿拉伯语 Moroccan Arabic"
+  },
+  {
+    "code": "arz_Arab",
+    "name": "埃及阿拉伯语 Egyptian Arabic"
+  },
+  {
+    "code": "asm_Beng",
+    "name": "阿萨姆语 Assamese"
+  },
+  {
+    "code": "ast_Latn",
+    "name": "阿斯图里亚斯语 Asturian"
+  },
+  {
+    "code": "awa_Deva",
+    "name": "阿瓦德语 Awadhi"
+  },
+  {
+    "code": "ayr_Latn",
+    "name": "中央艾马拉语 Central Aymara"
+  },
+  {
+    "code": "azb_Arab",
+    "name": "南阿塞拜疆语 South Azerbaijani"
+  },
+  {
+    "code": "azj_Latn",
+    "name": "北阿塞拜疆语 North Azerbaijani"
+  },
+  {
+    "code": "bak_Cyrl",
+    "name": "巴什基尔语 Bashkir"
+  },
+  {
+    "code": "bam_Latn",
+    "name": "班巴拉语 Bambara"
+  },
+  {
+    "code": "ban_Latn",
+    "name": "巴厘语 Balinese"
+  },
+  {
+    "code": "bel_Cyrl",
+    "name": "白俄罗斯语 Belarusian"
+  },
+  {
+    "code": "bem_Latn",
+    "name": "本巴语 Bemba"
+  },
+  {
+    "code": "ben_Beng",
+    "name": "孟加拉语 Bengali"
+  },
+  {
+    "code": "bho_Deva",
+    "name": "博杰普尔语 Bhojpuri"
+  },
+  {
+    "code": "bjn_Arab",
+    "name": "班查尔语（阿拉伯） Banjar (Arabic)"
+  },
+  {
+    "code": "bjn_Latn",
+    "name": "班查尔语（拉丁） Banjar (Latin)"
+  },
+  {
+    "code": "bod_Tibt",
+    "name": "藏语 Tibetan"
+  },
+  {
+    "code": "bos_Latn",
+    "name": "波斯尼亚语 Bosnian"
+  },
+  {
+    "code": "bug_Latn",
+    "name": "布吉语 Buginese"
+  },
+  {
+    "code": "bul_Cyrl",
+    "name": "保加利亚语 Bulgarian"
+  },
+  {
+    "code": "cat_Latn",
+    "name": "加泰罗尼亚语 Catalan"
+  },
+  {
+    "code": "ces_Latn",
+    "name": "捷克语 Czech"
+  },
+  {
+    "code": "cjk_Latn",
+    "name": "乔克韦语 Chokwe"
+  },
+  {
+    "code": "ckb_Arab",
+    "name": "索拉尼库尔德语 Central Kurdish (Sorani)"
+  },
+  {
+    "code": "crh_Latn",
+    "name": "克里米亚鞑靼语 Crimean Tatar"
+  },
+  {
+    "code": "cym_Latn",
+    "name": "威尔士语 Welsh"
+  },
+  {
+    "code": "dan_Latn",
+    "name": "丹麦语 Danish"
+  },
+  {
+    "code": "deu_Latn",
+    "name": "德语 German"
+  },
+  {
+    "code": "dik_Latn",
+    "name": "丁卡语 Dinka"
+  },
+  {
+    "code": "dyu_Latn",
+    "name": "迪乌拉语 Dyula"
+  },
+  {
+    "code": "dzo_Tibt",
+    "name": "宗喀语 Dzongkha"
+  },
+  {
+    "code": "ell_Grek",
+    "name": "希腊语 Greek"
+  },
+  {
+    "code": "epo_Latn",
+    "name": "世界语 Esperanto"
+  },
+  {
+    "code": "est_Latn",
+    "name": "爱沙尼亚语 Estonian"
+  },
+  {
+    "code": "eus_Latn",
+    "name": "巴斯克语 Basque"
+  },
+  {
+    "code": "ewe_Latn",
+    "name": "埃维语 Ewe"
+  },
+  {
+    "code": "fao_Latn",
+    "name": "法罗语 Faroese"
+  },
+  {
+    "code": "pes_Arab",
+    "name": "波斯语 Persian (Iranian)"
+  },
+  {
+    "code": "fij_Latn",
+    "name": "斐济语 Fijian"
+  },
+  {
+    "code": "fin_Latn",
+    "name": "芬兰语 Finnish"
+  },
+  {
+    "code": "fon_Latn",
+    "name": "丰语 Fon"
+  },
+  {
+    "code": "fra_Latn",
+    "name": "法语 French"
+  },
+  {
+    "code": "fur_Latn",
+    "name": "弗留利语 Friulian"
+  },
+  {
+    "code": "fuv_Latn",
+    "name": "富拉语（尼日利亚） Nigerian Fulfulde"
+  },
+  {
+    "code": "gla_Latn",
+    "name": "苏格兰盖尔语 Scottish Gaelic"
+  },
+  {
+    "code": "gle_Latn",
+    "name": "爱尔兰语 Irish"
+  },
+  {
+    "code": "glg_Latn",
+    "name": "加利西亚语 Galician"
+  },
+  {
+    "code": "grn_Latn",
+    "name": "瓜拉尼语 Guarani"
+  },
+  {
+    "code": "guj_Gujr",
+    "name": "古吉拉特语 Gujarati"
+  },
+  {
+    "code": "hat_Latn",
+    "name": "海地克里奥尔语 Haitian Creole"
+  },
+  {
+    "code": "hau_Latn",
+    "name": "豪萨语 Hausa"
+  },
+  {
+    "code": "heb_Hebr",
+    "name": "希伯来语 Hebrew"
+  },
+  {
+    "code": "hin_Deva",
+    "name": "印地语 Hindi"
+  },
+  {
+    "code": "hne_Deva",
+    "name": "切蒂斯格尔语 Chhattisgarhi"
+  },
+  {
+    "code": "hrv_Latn",
+    "name": "克罗地亚语 Croatian"
+  },
+  {
+    "code": "hun_Latn",
+    "name": "匈牙利语 Hungarian"
+  },
+  {
+    "code": "hye_Armn",
+    "name": "亚美尼亚语 Armenian"
+  },
+  {
+    "code": "ibo_Latn",
+    "name": "伊博语 Igbo"
+  },
+  {
+    "code": "ilo_Latn",
+    "name": "伊洛卡诺语 Iloko"
+  },
+  {
+    "code": "ind_Latn",
+    "name": "印度尼西亚语 Indonesian"
+  },
+  {
+    "code": "isl_Latn",
+    "name": "冰岛语 Icelandic"
+  },
+  {
+    "code": "ita_Latn",
+    "name": "意大利语 Italian"
+  },
+  {
+    "code": "jav_Latn",
+    "name": "爪哇语 Javanese"
+  },
+  {
+    "code": "jpn_Jpan",
+    "name": "日语 Japanese"
+  },
+  {
+    "code": "kab_Latn",
+    "name": "卡比尔语 Kabyle"
+  },
+  {
+    "code": "kac_Latn",
+    "name": "景颇语 Kachin"
+  },
+  {
+    "code": "kam_Latn",
+    "name": "坎巴语 Kamba"
+  },
+  {
+    "code": "kan_Knda",
+    "name": "卡纳达语 Kannada"
+  },
+  {
+    "code": "kas_Arab",
+    "name": "克什米尔语（阿拉伯） Kashmiri (Arabic)"
+  },
+  {
+    "code": "kas_Deva",
+    "name": "克什米尔语（天城） Kashmiri (Devanagari)"
+  },
+  {
+    "code": "kat_Geor",
+    "name": "格鲁吉亚语 Georgian"
+  },
+  {
+    "code": "knc_Arab",
+    "name": "中卡努里语（阿拉伯） Central Kanuri (Arabic)"
+  },
+  {
+    "code": "knc_Latn",
+    "name": "中卡努里语（拉丁） Central Kanuri (Latin)"
+  },
+  {
+    "code": "kaz_Cyrl",
+    "name": "哈萨克语 Kazakh"
+  },
+  {
+    "code": "kbp_Latn",
+    "name": "卡比耶语 Kabiye"
+  },
+  {
+    "code": "kea_Latn",
+    "name": "佛得角语 Kabuverdianu"
+  },
+  {
+    "code": "khm_Khmr",
+    "name": "高棉语 Khmer"
+  },
+  {
+    "code": "kik_Latn",
+    "name": "基库尤语 Kikuyu"
+  },
+  {
+    "code": "kin_Latn",
+    "name": "卢旺达语 Kinyarwanda"
+  },
+  {
+    "code": "kir_Cyrl",
+    "name": "吉尔吉斯语 Kyrgyz"
+  },
+  {
+    "code": "kmb_Latn",
+    "name": "金邦杜语 Kimbundu"
+  },
+  {
+    "code": "kon_Latn",
+    "name": "基孔戈语 Kikongo"
+  },
+  {
+    "code": "kor_Hang",
+    "name": "韩语 Korean"
+  },
+  {
+    "code": "kmr_Latn",
+    "name": "库尔曼吉库尔德语 Northern Kurdish (Kurmanji)"
+  },
+  {
+    "code": "lao_Laoo",
+    "name": "老挝语 Lao"
+  },
+  {
+    "code": "lvs_Latn",
+    "name": "标准拉脱维亚语 Standard Latvian"
+  },
+  {
+    "code": "lij_Latn",
+    "name": "利古里亚语 Ligurian"
+  },
+  {
+    "code": "lim_Latn",
+    "name": "林堡语 Limburgish"
+  },
+  {
+    "code": "lin_Latn",
+    "name": "林加拉语 Lingala"
+  },
+  {
+    "code": "lit_Latn",
+    "name": "立陶宛语 Lithuanian"
+  },
+  {
+    "code": "lmo_Latn",
+    "name": "伦巴第语 Lombard"
+  },
+  {
+    "code": "ltg_Latn",
+    "name": "拉特加莱语 Latgalian"
+  },
+  {
+    "code": "ltz_Latn",
+    "name": "卢森堡语 Luxembourgish"
+  },
+  {
+    "code": "lua_Latn",
+    "name": "卢巴-克赛语 Luba-Lulua"
+  },
+  {
+    "code": "lug_Latn",
+    "name": "卢干达语 Ganda"
+  },
+  {
+    "code": "luo_Latn",
+    "name": "卢奥语 Luo"
+  },
+  {
+    "code": "lus_Latn",
+    "name": "米佐语 Mizo"
+  },
+  {
+    "code": "mag_Deva",
+    "name": "摩揭陀语 Magahi"
+  },
+  {
+    "code": "mai_Deva",
+    "name": "迈蒂利语 Maithili"
+  },
+  {
+    "code": "mal_Mlym",
+    "name": "马拉雅拉姆语 Malayalam"
+  },
+  {
+    "code": "mar_Deva",
+    "name": "马拉地语 Marathi"
+  },
+  {
+    "code": "min_Latn",
+    "name": "米南加保语 Minangkabau"
+  },
+  {
+    "code": "mkd_Cyrl",
+    "name": "马其顿语 Macedonian"
+  },
+  {
+    "code": "plt_Latn",
+    "name": "高原马达加斯加语 Plate Malagasy"
+  },
+  {
+    "code": "mlt_Latn",
+    "name": "马耳他语 Maltese"
+  },
+  {
+    "code": "mni_Beng",
+    "name": "曼尼普尔语 Manipuri"
+  },
+  {
+    "code": "khk_Cyrl",
+    "name": "蒙古语（哈尔哈） Halh Mongolian"
+  },
+  {
+    "code": "mos_Latn",
+    "name": "莫西语 Mooré"
+  },
+  {
+    "code": "mri_Latn",
+    "name": "毛利语 Maori"
+  },
+  {
+    "code": "zsm_Latn",
+    "name": "标准马来语 Standard Malay"
+  },
+  {
+    "code": "mya_Mymr",
+    "name": "缅甸语 Burmese"
+  },
+  {
+    "code": "nld_Latn",
+    "name": "荷兰语 Dutch"
+  },
+  {
+    "code": "nno_Latn",
+    "name": "新挪威语 Norwegian Nynorsk"
+  },
+  {
+    "code": "nob_Latn",
+    "name": "书面挪威语 Norwegian Bokmål"
+  },
+  {
+    "code": "npi_Deva",
+    "name": "尼泊尔语 Nepali"
+  },
+  {
+    "code": "nso_Latn",
+    "name": "北索托语 Northern Sotho"
+  },
+  {
+    "code": "nus_Latn",
+    "name": "努埃尔语 Nuer"
+  },
+  {
+    "code": "nya_Latn",
+    "name": "尼扬贾语 Chichewa"
+  },
+  {
+    "code": "oci_Latn",
+    "name": "奥克语 Occitan"
+  },
+  {
+    "code": "gaz_Latn",
+    "name": "西古拉格语 West Gurage"
+  },
+  {
+    "code": "ory_Orya",
+    "name": "奥里亚语 Odia"
+  },
+  {
+    "code": "pag_Latn",
+    "name": "邦阿西楠语 Pangasinan"
+  },
+  {
+    "code": "pan_Guru",
+    "name": "旁遮普语 Punjabi"
+  },
+  {
+    "code": "pap_Latn",
+    "name": "帕皮阿门托语 Papiamento"
+  },
+  {
+    "code": "pol_Latn",
+    "name": "波兰语 Polish"
+  },
+  {
+    "code": "por_Latn",
+    "name": "葡萄牙语 Portuguese"
+  },
+  {
+    "code": "prs_Arab",
+    "name": "达里语 Dari (Afghan Persian)"
+  },
+  {
+    "code": "pbt_Arab",
+    "name": "南普什图语 Southern Pashto"
+  },
+  {
+    "code": "quy_Latn",
+    "name": "秘鲁克丘亚语 Peruvian Quechua"
+  },
+  {
+    "code": "ron_Latn",
+    "name": "罗马尼亚语 Romanian"
+  },
+  {
+    "code": "run_Latn",
+    "name": "基隆迪语 Kirundi"
+  },
+  {
+    "code": "rus_Cyrl",
+    "name": "俄语 Russian"
+  },
+  {
+    "code": "sag_Latn",
+    "name": "桑戈语 Sango"
+  },
+  {
+    "code": "san_Deva",
+    "name": "梵语 Sanskrit"
+  },
+  {
+    "code": "sat_Beng",
+    "name": "桑塔利语 Santali"
+  },
+  {
+    "code": "scn_Latn",
+    "name": "西西里语 Sicilian"
+  },
+  {
+    "code": "shn_Mymr",
+    "name": "掸语 Shan"
+  },
+  {
+    "code": "sin_Sinh",
+    "name": "僧伽罗语 Sinhala"
+  },
+  {
+    "code": "slk_Latn",
+    "name": "斯洛伐克语 Slovak"
+  },
+  {
+    "code": "slv_Latn",
+    "name": "斯洛文尼亚语 Slovenian"
+  },
+  {
+    "code": "smo_Latn",
+    "name": "萨摩亚语 Samoan"
+  },
+  {
+    "code": "sna_Latn",
+    "name": "绍纳语 Shona"
+  },
+  {
+    "code": "snd_Arab",
+    "name": "信德语 Sindhi"
+  },
+  {
+    "code": "som_Latn",
+    "name": "索马里语 Somali"
+  },
+  {
+    "code": "sot_Latn",
+    "name": "南索托语 Southern Sotho"
+  },
+  {
+    "code": "spa_Latn",
+    "name": "西班牙语 Spanish"
+  },
+  {
+    "code": "als_Latn",
+    "name": "阿尔伯塔意大利阿尔巴尼亚语 Arbëresh"
+  },
+  {
+    "code": "srd_Latn",
+    "name": "撒丁语 Sardinian"
+  },
+  {
+    "code": "srp_Cyrl",
+    "name": "塞尔维亚语 Serbian"
+  },
+  {
+    "code": "ssw_Latn",
+    "name": "斯瓦蒂语 Swati"
+  },
+  {
+    "code": "sun_Latn",
+    "name": "巽他语 Sundanese"
+  },
+  {
+    "code": "swe_Latn",
+    "name": "瑞典语 Swedish"
+  },
+  {
+    "code": "swh_Latn",
+    "name": "斯瓦希里语 Swahili"
+  },
+  {
+    "code": "szl_Latn",
+    "name": "西里西亚语 Silesian"
+  },
+  {
+    "code": "tam_Taml",
+    "name": "泰米尔语 Tamil"
+  },
+  {
+    "code": "tat_Cyrl",
+    "name": "鞑靼语 Tatar"
+  },
+  {
+    "code": "tel_Telu",
+    "name": "泰卢固语 Telugu"
+  },
+  {
+    "code": "tgk_Cyrl",
+    "name": "塔吉克语 Tajik"
+  },
+  {
+    "code": "tgl_Latn",
+    "name": "他加禄语 Tagalog"
+  },
+  {
+    "code": "tha_Thai",
+    "name": "泰语 Thai"
+  },
+  {
+    "code": "tir_Ethi",
+    "name": "提格里尼亚语 Tigrinya"
+  },
+  {
+    "code": "taq_Latn",
+    "name": "塔马舍克语（拉丁） Tamasheq (Latin)"
+  },
+  {
+    "code": "taq_Tfng",
+    "name": "塔马舍克语（提非纳） Tamasheq (Tifinagh)"
+  },
+  {
+    "code": "tpi_Latn",
+    "name": "皮钦语 Tok Pisin"
+  },
+  {
+    "code": "tsn_Latn",
+    "name": "茨瓦纳语 Tswana"
+  },
+  {
+    "code": "tso_Latn",
+    "name": "聪加语 Tsonga"
+  },
+  {
+    "code": "tuk_Latn",
+    "name": "土库曼语 Turkmen"
+  },
+  {
+    "code": "tum_Latn",
+    "name": "通布卡语 Tumbuka"
+  },
+  {
+    "code": "tur_Latn",
+    "name": "土耳其语 Turkish"
+  },
+  {
+    "code": "twi_Latn",
+    "name": "契维语 Twi"
+  },
+  {
+    "code": "tzm_Tfng",
+    "name": "中阿特拉斯塔马齐格特语 Central Atlas Tamazight"
+  },
+  {
+    "code": "uig_Arab",
+    "name": "维吾尔语 Uyghur"
+  },
+  {
+    "code": "ukr_Cyrl",
+    "name": "乌克兰语 Ukrainian"
+  },
+  {
+    "code": "umb_Latn",
+    "name": "翁本杜语 Umbundu"
+  },
+  {
+    "code": "urd_Arab",
+    "name": "乌尔都语 Urdu"
+  },
+  {
+    "code": "uzn_Latn",
+    "name": "标准乌兹别克语 Standard Uzbek"
+  },
+  {
+    "code": "vec_Latn",
+    "name": "威尼斯语 Venetian"
+  },
+  {
+    "code": "vie_Latn",
+    "name": "越南语 Vietnamese"
+  },
+  {
+    "code": "wol_Latn",
+    "name": "沃洛夫语 Wolof"
+  },
+  {
+    "code": "xho_Latn",
+    "name": "科萨语 Xhosa"
+  },
+  {
+    "code": "ydd_Hebr",
+    "name": "东意第绪语 Eastern Yiddish"
+  },
+  {
+    "code": "yor_Latn",
+    "name": "约鲁巴语 Yoruba"
+  },
+  {
+    "code": "zho_Hant",
+    "name": "繁体中文 Chinese (Traditional)"
+  },
+  {
+    "code": "zul_Latn",
+    "name": "祖鲁语 Zulu"
+  }
+]

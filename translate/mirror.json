@@ -1,0 +1,10 @@
+{
+  "note": "安装源分流配置。cn = 国内镜像源，intl = 境外源；cn 为空则全部走 intl。",
+  "cn": "",
+  "cnPack": "",
+  "cnLabel": "国内镜像",
+  "intl": "https://www.modelscope.cn/models",
+  "intlPack": "https://www.modelscope.cn/models",
+  "intlFallback": "https://hf-mirror.com",
+  "probeTimeoutMs": 1500
+}

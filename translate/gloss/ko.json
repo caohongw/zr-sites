@@ -1,0 +1,797 @@
+{
+  "pair": "zh+en|ko",
+  "note": "中→韩术语表（2026-12-12 从 47 条扩到 118 条）。koAlt = 同义写法，命中任一即算术语落实，避免把正确译文当漏译去重译。",
+  "terms": [
+    {
+      "zh": "发票",
+      "en": "invoice",
+      "ko": "인보이스",
+      "koAlt": [
+        "청구서",
+        "송장"
+      ]
+    },
+    {
+      "zh": "商业发票",
+      "en": "commercial invoice",
+      "ko": "상업 송장",
+      "koAlt": [
+        "상업 인보이스"
+      ]
+    },
+    {
+      "zh": "发票号",
+      "en": "invoice number",
+      "ko": "송장 번호"
+    },
+    {
+      "zh": "付款",
+      "en": "payment",
+      "ko": "지불",
+      "koAlt": [
+        "결제"
+      ]
+    },
+    {
+      "zh": "付款条件",
+      "en": "payment terms",
+      "ko": "지불 조건"
+    },
+    {
+      "zh": "预付款",
+      "en": "advance payment",
+      "ko": "선금",
+      "koAlt": [
+        "선불금",
+        "선수금"
+      ]
+    },
+    {
+      "zh": "货到付款",
+      "en": "cash on delivery",
+      "ko": "착불"
+    },
+    {
+      "zh": "电汇",
+      "en": "wire transfer",
+      "ko": "전신 송금",
+      "koAlt": [
+        "송금"
+      ]
+    },
+    {
+      "zh": "信用证",
+      "en": "letter of credit",
+      "ko": "신용장"
+    },
+    {
+      "zh": "结算",
+      "en": "settlement",
+      "ko": "정산",
+      "koAlt": [
+        "결제"
+      ]
+    },
+    {
+      "zh": "账期",
+      "en": "payment term",
+      "ko": "결제 기한"
+    },
+    {
+      "zh": "逾期",
+      "en": "overdue",
+      "ko": "연체",
+      "koAlt": [
+        "기한 초과"
+      ]
+    },
+    {
+      "zh": "合同",
+      "en": "contract",
+      "ko": "계약서"
+    },
+    {
+      "zh": "合同条款",
+      "en": "contract terms",
+      "ko": "계약 조항"
+    },
+    {
+      "zh": "保密协议",
+      "en": "non-disclosure agreement",
+      "ko": "비밀 유지 계약서"
+    },
+    {
+      "zh": "备忘录",
+      "en": "memorandum",
+      "ko": "각서",
+      "koAlt": [
+        "양해 각서"
+      ]
+    },
+    {
+      "zh": "生效",
+      "en": "take effect",
+      "ko": "발효",
+      "koAlt": [
+        "발효되다"
+      ]
+    },
+    {
+      "zh": "终止",
+      "en": "terminate",
+      "ko": "해지",
+      "koAlt": [
+        "종료"
+      ]
+    },
+    {
+      "zh": "续签",
+      "en": "renew",
+      "ko": "갱신",
+      "koAlt": [
+        "연장"
+      ]
+    },
+    {
+      "zh": "违约金",
+      "en": "penalty",
+      "ko": "위약금"
+    },
+    {
+      "zh": "索赔",
+      "en": "claim",
+      "ko": "클레임",
+      "koAlt": [
+        "배상 청구"
+      ]
+    },
+    {
+      "zh": "赔偿",
+      "en": "compensation",
+      "ko": "배상"
+    },
+    {
+      "zh": "仲裁",
+      "en": "arbitration",
+      "ko": "중재"
+    },
+    {
+      "zh": "报价",
+      "en": "quotation",
+      "ko": "견적서",
+      "koAlt": [
+        "견적"
+      ]
+    },
+    {
+      "zh": "报价单",
+      "en": "quotation sheet",
+      "ko": "견적서",
+      "koAlt": [
+        "견적"
+      ]
+    },
+    {
+      "zh": "询价",
+      "en": "inquiry",
+      "ko": "견적 요청"
+    },
+    {
+      "zh": "报价有效期",
+      "en": "quotation validity",
+      "ko": "견적 유효기간"
+    },
+    {
+      "zh": "议价",
+      "en": "price negotiation",
+      "ko": "가격 협상"
+    },
+    {
+      "zh": "折扣",
+      "en": "discount",
+      "ko": "할인"
+    },
+    {
+      "zh": "佣金",
+      "en": "commission",
+      "ko": "수수료"
+    },
+    {
+      "zh": "订单",
+      "en": "order",
+      "ko": "주문서"
+    },
+    {
+      "zh": "采购订单",
+      "en": "purchase order",
+      "ko": "구매 주문서"
+    },
+    {
+      "zh": "交货",
+      "en": "delivery",
+      "ko": "납품",
+      "koAlt": [
+        "납품하다",
+        "인도"
+      ]
+    },
+    {
+      "zh": "交货期",
+      "en": "delivery date",
+      "ko": "납기",
+      "koAlt": [
+        "납품 기한"
+      ]
+    },
+    {
+      "zh": "发货",
+      "en": "shipment",
+      "ko": "출고",
+      "koAlt": [
+        "발송"
+      ]
+    },
+    {
+      "zh": "到货",
+      "en": "arrival",
+      "ko": "입고",
+      "koAlt": [
+        "도착"
+      ]
+    },
+    {
+      "zh": "供应商",
+      "en": "supplier",
+      "ko": "공급업체"
+    },
+    {
+      "zh": "客户",
+      "en": "customer",
+      "ko": "고객"
+    },
+    {
+      "zh": "代理",
+      "en": "agent",
+      "ko": "대리점",
+      "koAlt": [
+        "에이전트"
+      ]
+    },
+    {
+      "zh": "独家代理",
+      "en": "exclusive agent",
+      "ko": "독점 대리점"
+    },
+    {
+      "zh": "经销商",
+      "en": "distributor",
+      "ko": "유통업체",
+      "koAlt": [
+        "판매점"
+      ]
+    },
+    {
+      "zh": "季度",
+      "en": "quarter",
+      "ko": "분기"
+    },
+    {
+      "zh": "提交",
+      "en": "submit",
+      "ko": "제출하다",
+      "koAlt": [
+        "제출"
+      ]
+    },
+    {
+      "zh": "延迟",
+      "en": "delay",
+      "ko": "지연되다",
+      "koAlt": [
+        "지연"
+      ]
+    },
+    {
+      "zh": "增值税",
+      "en": "VAT",
+      "ko": "부가가치세",
+      "koAlt": [
+        "부가세"
+      ]
+    },
+    {
+      "zh": "企业所得税",
+      "en": "corporate income tax",
+      "ko": "법인세"
+    },
+    {
+      "zh": "税率",
+      "en": "tax rate",
+      "ko": "세율"
+    },
+    {
+      "zh": "税前",
+      "en": "before tax",
+      "ko": "세전"
+    },
+    {
+      "zh": "税后",
+      "en": "after tax",
+      "ko": "세후"
+    },
+    {
+      "zh": "关税",
+      "en": "customs duty",
+      "ko": "관세"
+    },
+    {
+      "zh": "关税及增值税",
+      "en": "duties and VAT",
+      "ko": "관세 및 부가가치세"
+    },
+    {
+      "zh": "报关",
+      "en": "customs declaration",
+      "ko": "통관",
+      "koAlt": [
+        "세관 신고"
+      ]
+    },
+    {
+      "zh": "清关",
+      "en": "customs clearance",
+      "ko": "통관 절차",
+      "koAlt": [
+        "세관 통과"
+      ]
+    },
+    {
+      "zh": "原产地证",
+      "en": "certificate of origin",
+      "ko": "원산지 증명서"
+    },
+    {
+      "zh": "总额",
+      "en": "total amount",
+      "ko": "총액"
+    },
+    {
+      "zh": "财务报表",
+      "en": "financial statement",
+      "ko": "재무제표"
+    },
+    {
+      "zh": "应收账款",
+      "en": "accounts receivable",
+      "ko": "미수금"
+    },
+    {
+      "zh": "应付账款",
+      "en": "accounts payable",
+      "ko": "미지급금"
+    },
+    {
+      "zh": "现金流",
+      "en": "cash flow",
+      "ko": "현금 흐름"
+    },
+    {
+      "zh": "利润",
+      "en": "profit",
+      "ko": "이익"
+    },
+    {
+      "zh": "利润率",
+      "en": "profit margin",
+      "ko": "이윤율",
+      "koAlt": [
+        "이익률"
+      ]
+    },
+    {
+      "zh": "成本",
+      "en": "cost",
+      "ko": "원가"
+    },
+    {
+      "zh": "预算",
+      "en": "budget",
+      "ko": "예산"
+    },
+    {
+      "zh": "汇率",
+      "en": "exchange rate",
+      "ko": "환율"
+    },
+    {
+      "zh": "库存",
+      "en": "inventory",
+      "ko": "재고",
+      "koAlt": [
+        "재고량"
+      ]
+    },
+    {
+      "zh": "仓储",
+      "en": "warehouse",
+      "ko": "창고"
+    },
+    {
+      "zh": "仓储费",
+      "en": "storage fee",
+      "ko": "창고료"
+    },
+    {
+      "zh": "物流",
+      "en": "logistics",
+      "ko": "물류"
+    },
+    {
+      "zh": "运费",
+      "en": "freight",
+      "ko": "운송비",
+      "koAlt": [
+        "운임"
+      ]
+    },
+    {
+      "zh": "海运",
+      "en": "sea freight",
+      "ko": "해상 운송",
+      "koAlt": [
+        "해운"
+      ]
+    },
+    {
+      "zh": "空运",
+      "en": "air freight",
+      "ko": "항공 운송",
+      "koAlt": [
+        "항공편"
+      ]
+    },
+    {
+      "zh": "陆运",
+      "en": "land transport",
+      "ko": "육상 운송"
+    },
+    {
+      "zh": "集装箱",
+      "en": "container",
+      "ko": "컨테이너"
+    },
+    {
+      "zh": "托盘",
+      "en": "pallet",
+      "ko": "팔레트"
+    },
+    {
+      "zh": "装箱单",
+      "en": "packing list",
+      "ko": "포장 명세서",
+      "koAlt": [
+        "패킹리스트"
+      ]
+    },
+    {
+      "zh": "提单",
+      "en": "bill of lading",
+      "ko": "선하증권"
+    },
+    {
+      "zh": "快递",
+      "en": "express delivery",
+      "ko": "택배",
+      "koAlt": [
+        "특송"
+      ]
+    },
+    {
+      "zh": "跟踪号",
+      "en": "tracking number",
+      "ko": "운송장 번호"
+    },
+    {
+      "zh": "签收",
+      "en": "sign for receipt",
+      "ko": "수령 확인",
+      "koAlt": [
+        "수령"
+      ]
+    },
+    {
+      "zh": "保修",
+      "en": "warranty",
+      "ko": "보증"
+    },
+    {
+      "zh": "售后",
+      "en": "after-sales service",
+      "ko": "애프터서비스",
+      "koAlt": [
+        "사후 서비스"
+      ]
+    },
+    {
+      "zh": "退款",
+      "en": "refund",
+      "ko": "환불",
+      "koAlt": [
+        "환급"
+      ]
+    },
+    {
+      "zh": "退货",
+      "en": "return",
+      "ko": "반품"
+    },
+    {
+      "zh": "返修",
+      "en": "repair",
+      "ko": "수리"
+    },
+    {
+      "zh": "备件",
+      "en": "spare part",
+      "ko": "예비 부품",
+      "koAlt": [
+        "부품"
+      ]
+    },
+    {
+      "zh": "批发",
+      "en": "wholesale",
+      "ko": "도매",
+      "koAlt": [
+        "도매상"
+      ]
+    },
+    {
+      "zh": "零售",
+      "en": "retail",
+      "ko": "소매",
+      "koAlt": [
+        "소매점"
+      ]
+    },
+    {
+      "zh": "质检",
+      "en": "quality inspection",
+      "ko": "품질 검사"
+    },
+    {
+      "zh": "合格证",
+      "en": "certificate of conformity",
+      "ko": "합격 증명서"
+    },
+    {
+      "zh": "次品",
+      "en": "defective product",
+      "ko": "불량품"
+    },
+    {
+      "zh": "型号",
+      "en": "model",
+      "ko": "모델"
+    },
+    {
+      "zh": "规格",
+      "en": "specification",
+      "ko": "사양"
+    },
+    {
+      "zh": "样品",
+      "en": "sample",
+      "ko": "샘플"
+    },
+    {
+      "zh": "包装",
+      "en": "packaging",
+      "ko": "포장"
+    },
+    {
+      "zh": "说明书",
+      "en": "instructions",
+      "ko": "설명서"
+    },
+    {
+      "zh": "保质期",
+      "en": "shelf life",
+      "ko": "유통기한"
+    },
+    {
+      "zh": "使用期限",
+      "en": "expiry date",
+      "ko": "사용 기한"
+    },
+    {
+      "zh": "储存条件",
+      "en": "storage conditions",
+      "ko": "보관 조건"
+    },
+    {
+      "zh": "生产批号",
+      "en": "batch number",
+      "ko": "제조 번호"
+    },
+    {
+      "zh": "成分",
+      "en": "ingredient",
+      "ko": "성분"
+    },
+    {
+      "zh": "净含量",
+      "en": "net content",
+      "ko": "순내용량",
+      "koAlt": [
+        "내용량"
+      ]
+    },
+    {
+      "zh": "机场",
+      "en": "airport",
+      "ko": "공항"
+    },
+    {
+      "zh": "登机口",
+      "en": "boarding gate",
+      "ko": "탑승구"
+    },
+    {
+      "zh": "值机",
+      "en": "check-in",
+      "ko": "체크인"
+    },
+    {
+      "zh": "行李",
+      "en": "luggage",
+      "ko": "수하물"
+    },
+    {
+      "zh": "签证",
+      "en": "visa",
+      "ko": "비자"
+    },
+    {
+      "zh": "护照",
+      "en": "passport",
+      "ko": "여권"
+    },
+    {
+      "zh": "火车站",
+      "en": "railway station",
+      "ko": "기차역"
+    },
+    {
+      "zh": "地铁",
+      "en": "subway",
+      "ko": "지하철"
+    },
+    {
+      "zh": "公交",
+      "en": "bus",
+      "ko": "버스"
+    },
+    {
+      "zh": "出租车",
+      "en": "taxi",
+      "ko": "택시"
+    },
+    {
+      "zh": "酒店",
+      "en": "hotel",
+      "ko": "호텔"
+    },
+    {
+      "zh": "房间",
+      "en": "room",
+      "ko": "객실"
+    },
+    {
+      "zh": "早餐",
+      "en": "breakfast",
+      "ko": "조식",
+      "koAlt": [
+        "아침 식사"
+      ]
+    },
+    {
+      "zh": "预约",
+      "en": "reservation",
+      "ko": "예약"
+    },
+    {
+      "zh": "退房",
+      "en": "check-out",
+      "ko": "체크아웃"
+    },
+    {
+      "zh": "结账",
+      "en": "checkout",
+      "ko": "계산",
+      "koAlt": [
+        "계산하다",
+        "결제"
+      ]
+    },
+    {
+      "zh": "现金",
+      "en": "cash",
+      "ko": "현금"
+    },
+    {
+      "zh": "刷卡",
+      "en": "card payment",
+      "ko": "카드 결제"
+    },
+    {
+      "zh": "找零",
+      "en": "change",
+      "ko": "거스름돈"
+    },
+    {
+      "zh": "收据",
+      "en": "receipt",
+      "ko": "영수증",
+      "koAlt": [
+        "영수증서"
+      ]
+    },
+    {
+      "zh": "药店",
+      "en": "pharmacy",
+      "ko": "약국"
+    },
+    {
+      "zh": "医院",
+      "en": "hospital",
+      "ko": "병원"
+    },
+    {
+      "zh": "急救",
+      "en": "emergency",
+      "ko": "응급"
+    },
+    {
+      "zh": "处方",
+      "en": "prescription",
+      "ko": "처방전"
+    },
+    {
+      "zh": "剂量",
+      "en": "dosage",
+      "ko": "복용량",
+      "koAlt": [
+        "용량"
+      ]
+    },
+    {
+      "zh": "过敏",
+      "en": "allergy",
+      "ko": "알레르기"
+    },
+    {
+      "zh": "保险",
+      "en": "insurance",
+      "ko": "보험"
+    }
+  ],
+  "postfix": [
+    {
+      "bad": "인보이스스",
+      "good": "인보이스"
+    },
+    {
+      "bad": "분기기",
+      "good": "분기"
+    },
+    {
+      "bad": "송장장",
+      "good": "송장"
+    },
+    {
+      "bad": "제출하다다",
+      "good": "제출하다"
+    }
+  ]
+}

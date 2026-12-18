@@ -1,0 +1,386 @@
+{
+ "pair": "zh+en|ar",
+ "terms": [
+  {
+   "zh": "发票",
+   "en": "invoice",
+   "ar": "فاتورة"
+  },
+  {
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "ar": "فاتورة تجارية"
+  },
+  {
+   "zh": "付款",
+   "en": "payment",
+   "ar": "دفع"
+  },
+  {
+   "zh": "付款条件",
+   "en": "payment terms",
+   "ar": "شروط الدفع"
+  },
+  {
+   "zh": "预付款",
+   "en": "advance payment",
+   "ar": "دفعة مقدمة"
+  },
+  {
+   "zh": "合同",
+   "en": "contract",
+   "ar": "عقد"
+  },
+  {
+   "zh": "报价",
+   "en": "quotation",
+   "ar": "عرض سعر"
+  },
+  {
+   "zh": "报价单",
+   "en": "quotation sheet",
+   "ar": "ورقة عرض السعر"
+  },
+  {
+   "zh": "报价有效期",
+   "en": "quotation validity",
+   "ar": "صلاحية عرض السعر"
+  },
+  {
+   "zh": "议价",
+   "en": "price negotiation",
+   "ar": "مفاوضة السعر"
+  },
+  {
+   "zh": "折扣",
+   "en": "discount",
+   "ar": "خصم"
+  },
+  {
+   "zh": "佣金",
+   "en": "commission",
+   "ar": "عمولة"
+  },
+  {
+   "zh": "订单",
+   "en": "order",
+   "ar": "طلب"
+  },
+  {
+   "zh": "采购订单",
+   "en": "purchase order",
+   "ar": "أمر شراء"
+  },
+  {
+   "zh": "交货",
+   "en": "delivery",
+   "ar": "تسليم"
+  },
+  {
+   "zh": "交货期",
+   "en": "delivery date",
+   "ar": "تاريخ التسليم"
+  },
+  {
+   "zh": "发货",
+   "en": "shipment",
+   "ar": "شحن"
+  },
+  {
+   "zh": "到货",
+   "en": "arrival",
+   "ar": "وصول"
+  },
+  {
+   "zh": "供应商",
+   "en": "supplier",
+   "ar": "مورد"
+  },
+  {
+   "zh": "客户",
+   "en": "customer",
+   "ar": "عميل"
+  },
+  {
+   "zh": "独家代理",
+   "en": "exclusive agent",
+   "ar": "وكيل حصري"
+  },
+  {
+   "zh": "季度",
+   "en": "quarter",
+   "ar": "ربع سنة"
+  },
+  {
+   "zh": "提交",
+   "en": "submit",
+   "ar": "تقديم"
+  },
+  {
+   "zh": "延迟",
+   "en": "delay",
+   "ar": "تأخير"
+  },
+  {
+   "zh": "增值税",
+   "en": "VAT",
+   "ar": "ضريبة القيمة المضافة"
+  },
+  {
+   "zh": "总额",
+   "en": "total amount",
+   "ar": "المبلغ الإجمالي"
+  },
+  {
+   "zh": "汇率",
+   "en": "exchange rate",
+   "ar": "سعر الصرف"
+  },
+  {
+   "zh": "结算",
+   "en": "settlement",
+   "ar": "تسوية"
+  },
+  {
+   "zh": "账期",
+   "en": "payment term",
+   "ar": "مهلة الدفع"
+  },
+  {
+   "zh": "逾期",
+   "en": "overdue",
+   "ar": "متأخر"
+  },
+  {
+   "zh": "违约金",
+   "en": "penalty",
+   "ar": "غرامة تأخير"
+  },
+  {
+   "zh": "索赔",
+   "en": "claim",
+   "ar": "مطالبة"
+  },
+  {
+   "zh": "库存",
+   "en": "inventory",
+   "ar": "مخزون"
+  },
+  {
+   "zh": "仓储",
+   "en": "warehouse",
+   "ar": "مستودع"
+  },
+  {
+   "zh": "物流",
+   "en": "logistics",
+   "ar": "لوجستيات"
+  },
+  {
+   "zh": "运费",
+   "en": "freight",
+   "ar": "أجرة الشحن"
+  },
+  {
+   "zh": "海运",
+   "en": "sea freight",
+   "ar": "شحن بحري"
+  },
+  {
+   "zh": "空运",
+   "en": "air freight",
+   "ar": "شحن جوي"
+  },
+  {
+   "zh": "集装箱",
+   "en": "container",
+   "ar": "حاوية"
+  },
+  {
+   "zh": "托盘",
+   "en": "pallet",
+   "ar": "منصة تحميل"
+  },
+  {
+   "zh": "装箱单",
+   "en": "packing list",
+   "ar": "قائمة تعبئة"
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading",
+   "ar": "بوليصة شحن"
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "ar": "شهادة منشأ"
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit",
+   "ar": "اعتماد مستندي"
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty",
+   "ar": "رسوم جمركية"
+  },
+  {
+   "zh": "报关",
+   "en": "customs declaration",
+   "ar": "تصريح جمركي"
+  },
+  {
+   "zh": "清关",
+   "en": "customs clearance",
+   "ar": "تخليص جمركي"
+  },
+  {
+   "zh": "快递",
+   "en": "express delivery",
+   "ar": "توصيل سريع"
+  },
+  {
+   "zh": "保修",
+   "en": "warranty",
+   "ar": "ضمان"
+  },
+  {
+   "zh": "售后",
+   "en": "after-sales service",
+   "ar": "خدمة ما بعد البيع"
+  },
+  {
+   "zh": "退款",
+   "en": "refund",
+   "ar": "استرداد"
+  },
+  {
+   "zh": "退货",
+   "en": "return",
+   "ar": "إرجاع"
+  },
+  {
+   "zh": "批发",
+   "en": "wholesale",
+   "ar": "بيع بالجملة"
+  },
+  {
+   "zh": "零售",
+   "en": "retail",
+   "ar": "بيع بالتجزئة"
+  },
+  {
+   "zh": "利润",
+   "en": "profit",
+   "ar": "ربح"
+  },
+  {
+   "zh": "成本",
+   "en": "cost",
+   "ar": "تكلفة"
+  },
+  {
+   "zh": "预算",
+   "en": "budget",
+   "ar": "ميزانية"
+  },
+  {
+   "zh": "质检",
+   "en": "quality inspection",
+   "ar": "فحص الجودة"
+  },
+  {
+   "zh": "合格证",
+   "en": "certificate of conformity",
+   "ar": "شهادة مطابقة"
+  },
+  {
+   "zh": "次品",
+   "en": "defective product",
+   "ar": "منتج معيب"
+  },
+  {
+   "zh": "规格",
+   "en": "specification",
+   "ar": "مواصفات"
+  },
+  {
+   "zh": "型号",
+   "en": "model",
+   "ar": "طراز"
+  },
+  {
+   "zh": "样品",
+   "en": "sample",
+   "ar": "عينة"
+  },
+  {
+   "zh": "包装",
+   "en": "packaging",
+   "ar": "تغليف"
+  },
+  {
+   "zh": "说明书",
+   "en": "instructions",
+   "ar": "تعليمات"
+  },
+  {
+   "zh": "保质期",
+   "en": "shelf life",
+   "ar": "مدة الصلاحية"
+  },
+  {
+   "zh": "生产批号",
+   "en": "batch number",
+   "ar": "رقم الدفعة"
+  },
+  {
+   "zh": "机场",
+   "en": "airport",
+   "ar": "مطار"
+  },
+  {
+   "zh": "酒店",
+   "en": "hotel",
+   "ar": "فندق"
+  },
+  {
+   "zh": "预约",
+   "en": "reservation",
+   "ar": "حجز"
+  },
+  {
+   "zh": "收据",
+   "en": "receipt",
+   "ar": "إيصال"
+  },
+  {
+   "zh": "药店",
+   "en": "pharmacy",
+   "ar": "صيدلية"
+  },
+  {
+   "zh": "医院",
+   "en": "hospital",
+   "ar": "مستشفى"
+  },
+  {
+   "zh": "处方",
+   "en": "prescription",
+   "ar": "وصفة طبية"
+  },
+  {
+   "zh": "保险",
+   "en": "insurance",
+   "ar": "تأمين"
+  },
+  {
+   "zh": "现金",
+   "en": "cash",
+   "ar": "نقدا"
+  }
+ ],
+ "postfix": []
+}

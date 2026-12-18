@@ -1,0 +1,386 @@
+{
+ "pair": "zh+en|de",
+ "terms": [
+  {
+   "zh": "发票",
+   "en": "invoice",
+   "de": "Rechnung"
+  },
+  {
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "de": "Handelsrechnung"
+  },
+  {
+   "zh": "付款",
+   "en": "payment",
+   "de": "Zahlung"
+  },
+  {
+   "zh": "付款条件",
+   "en": "payment terms",
+   "de": "Zahlungsbedingungen"
+  },
+  {
+   "zh": "预付款",
+   "en": "advance payment",
+   "de": "Vorauszahlung"
+  },
+  {
+   "zh": "合同",
+   "en": "contract",
+   "de": "Vertrag"
+  },
+  {
+   "zh": "报价",
+   "en": "quotation",
+   "de": "Angebot"
+  },
+  {
+   "zh": "报价单",
+   "en": "quotation sheet",
+   "de": "Angebotsblatt"
+  },
+  {
+   "zh": "报价有效期",
+   "en": "quotation validity",
+   "de": "Angebotsgültigkeit"
+  },
+  {
+   "zh": "议价",
+   "en": "price negotiation",
+   "de": "Preisverhandlung"
+  },
+  {
+   "zh": "折扣",
+   "en": "discount",
+   "de": "Rabatt"
+  },
+  {
+   "zh": "佣金",
+   "en": "commission",
+   "de": "Provision"
+  },
+  {
+   "zh": "订单",
+   "en": "order",
+   "de": "Bestellung"
+  },
+  {
+   "zh": "采购订单",
+   "en": "purchase order",
+   "de": "Bestellung (Einkauf)"
+  },
+  {
+   "zh": "交货",
+   "en": "delivery",
+   "de": "Lieferung"
+  },
+  {
+   "zh": "交货期",
+   "en": "delivery date",
+   "de": "Liefertermin"
+  },
+  {
+   "zh": "发货",
+   "en": "shipment",
+   "de": "Versand"
+  },
+  {
+   "zh": "到货",
+   "en": "arrival",
+   "de": "Wareneingang"
+  },
+  {
+   "zh": "供应商",
+   "en": "supplier",
+   "de": "Lieferant"
+  },
+  {
+   "zh": "客户",
+   "en": "customer",
+   "de": "Kunde"
+  },
+  {
+   "zh": "独家代理",
+   "en": "exclusive agent",
+   "de": "Alleinvertreter"
+  },
+  {
+   "zh": "季度",
+   "en": "quarter",
+   "de": "Quartal"
+  },
+  {
+   "zh": "提交",
+   "en": "submit",
+   "de": "einreichen"
+  },
+  {
+   "zh": "延迟",
+   "en": "delay",
+   "de": "Verzögerung"
+  },
+  {
+   "zh": "增值税",
+   "en": "VAT",
+   "de": "Mehrwertsteuer"
+  },
+  {
+   "zh": "总额",
+   "en": "total amount",
+   "de": "Gesamtbetrag"
+  },
+  {
+   "zh": "汇率",
+   "en": "exchange rate",
+   "de": "Wechselkurs"
+  },
+  {
+   "zh": "结算",
+   "en": "settlement",
+   "de": "Abrechnung"
+  },
+  {
+   "zh": "账期",
+   "en": "payment term",
+   "de": "Zahlungsziel"
+  },
+  {
+   "zh": "逾期",
+   "en": "overdue",
+   "de": "überfällig"
+  },
+  {
+   "zh": "违约金",
+   "en": "penalty",
+   "de": "Vertragsstrafe"
+  },
+  {
+   "zh": "索赔",
+   "en": "claim",
+   "de": "Schadensersatzforderung"
+  },
+  {
+   "zh": "库存",
+   "en": "inventory",
+   "de": "Lagerbestand"
+  },
+  {
+   "zh": "仓储",
+   "en": "warehouse",
+   "de": "Lager"
+  },
+  {
+   "zh": "物流",
+   "en": "logistics",
+   "de": "Logistik"
+  },
+  {
+   "zh": "运费",
+   "en": "freight",
+   "de": "Fracht"
+  },
+  {
+   "zh": "海运",
+   "en": "sea freight",
+   "de": "Seefracht"
+  },
+  {
+   "zh": "空运",
+   "en": "air freight",
+   "de": "Luftfracht"
+  },
+  {
+   "zh": "集装箱",
+   "en": "container",
+   "de": "Container"
+  },
+  {
+   "zh": "托盘",
+   "en": "pallet",
+   "de": "Palette"
+  },
+  {
+   "zh": "装箱单",
+   "en": "packing list",
+   "de": "Packliste"
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading",
+   "de": "Konnossement"
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "de": "Ursprungszeugnis"
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit",
+   "de": "Akkreditiv"
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty",
+   "de": "Zoll"
+  },
+  {
+   "zh": "报关",
+   "en": "customs declaration",
+   "de": "Zollanmeldung"
+  },
+  {
+   "zh": "清关",
+   "en": "customs clearance",
+   "de": "Zollabfertigung"
+  },
+  {
+   "zh": "快递",
+   "en": "express delivery",
+   "de": "Kurier"
+  },
+  {
+   "zh": "保修",
+   "en": "warranty",
+   "de": "Garantie"
+  },
+  {
+   "zh": "售后",
+   "en": "after-sales service",
+   "de": "Kundendienst"
+  },
+  {
+   "zh": "退款",
+   "en": "refund",
+   "de": "Rückerstattung"
+  },
+  {
+   "zh": "退货",
+   "en": "return",
+   "de": "Rücksendung"
+  },
+  {
+   "zh": "批发",
+   "en": "wholesale",
+   "de": "Großhandel"
+  },
+  {
+   "zh": "零售",
+   "en": "retail",
+   "de": "Einzelhandel"
+  },
+  {
+   "zh": "利润",
+   "en": "profit",
+   "de": "Gewinn"
+  },
+  {
+   "zh": "成本",
+   "en": "cost",
+   "de": "Kosten"
+  },
+  {
+   "zh": "预算",
+   "en": "budget",
+   "de": "Budget"
+  },
+  {
+   "zh": "质检",
+   "en": "quality inspection",
+   "de": "Qualitätsprüfung"
+  },
+  {
+   "zh": "合格证",
+   "en": "certificate of conformity",
+   "de": "Konformitätsbescheinigung"
+  },
+  {
+   "zh": "次品",
+   "en": "defective product",
+   "de": "Ausschussware"
+  },
+  {
+   "zh": "规格",
+   "en": "specification",
+   "de": "Spezifikation"
+  },
+  {
+   "zh": "型号",
+   "en": "model",
+   "de": "Modell"
+  },
+  {
+   "zh": "样品",
+   "en": "sample",
+   "de": "Muster"
+  },
+  {
+   "zh": "包装",
+   "en": "packaging",
+   "de": "Verpackung"
+  },
+  {
+   "zh": "说明书",
+   "en": "instructions",
+   "de": "Anleitung"
+  },
+  {
+   "zh": "保质期",
+   "en": "shelf life",
+   "de": "Mindesthaltbarkeit"
+  },
+  {
+   "zh": "生产批号",
+   "en": "batch number",
+   "de": "Chargennummer"
+  },
+  {
+   "zh": "机场",
+   "en": "airport",
+   "de": "Flughafen"
+  },
+  {
+   "zh": "酒店",
+   "en": "hotel",
+   "de": "Hotel"
+  },
+  {
+   "zh": "预约",
+   "en": "reservation",
+   "de": "Reservierung"
+  },
+  {
+   "zh": "收据",
+   "en": "receipt",
+   "de": "Quittung"
+  },
+  {
+   "zh": "药店",
+   "en": "pharmacy",
+   "de": "Apotheke"
+  },
+  {
+   "zh": "医院",
+   "en": "hospital",
+   "de": "Krankenhaus"
+  },
+  {
+   "zh": "处方",
+   "en": "prescription",
+   "de": "Rezept"
+  },
+  {
+   "zh": "保险",
+   "en": "insurance",
+   "de": "Versicherung"
+  },
+  {
+   "zh": "现金",
+   "en": "cash",
+   "de": "Bargeld"
+  }
+ ],
+ "postfix": []
+}

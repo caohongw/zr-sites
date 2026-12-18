@@ -1,0 +1,386 @@
+{
+ "pair": "zh+en|vi",
+ "terms": [
+  {
+   "zh": "发票",
+   "en": "invoice",
+   "vi": "hóa đơn"
+  },
+  {
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "vi": "hóa đơn thương mại"
+  },
+  {
+   "zh": "付款",
+   "en": "payment",
+   "vi": "thanh toán"
+  },
+  {
+   "zh": "付款条件",
+   "en": "payment terms",
+   "vi": "điều kiện thanh toán"
+  },
+  {
+   "zh": "预付款",
+   "en": "advance payment",
+   "vi": "tạm ứng"
+  },
+  {
+   "zh": "合同",
+   "en": "contract",
+   "vi": "hợp đồng"
+  },
+  {
+   "zh": "报价",
+   "en": "quotation",
+   "vi": "báo giá"
+  },
+  {
+   "zh": "报价单",
+   "en": "quotation sheet",
+   "vi": "bảng báo giá"
+  },
+  {
+   "zh": "报价有效期",
+   "en": "quotation validity",
+   "vi": "hiệu lực báo giá"
+  },
+  {
+   "zh": "议价",
+   "en": "price negotiation",
+   "vi": "thương lượng giá"
+  },
+  {
+   "zh": "折扣",
+   "en": "discount",
+   "vi": "chiết khấu"
+  },
+  {
+   "zh": "佣金",
+   "en": "commission",
+   "vi": "hoa hồng"
+  },
+  {
+   "zh": "订单",
+   "en": "order",
+   "vi": "đơn hàng"
+  },
+  {
+   "zh": "采购订单",
+   "en": "purchase order",
+   "vi": "đơn đặt hàng"
+  },
+  {
+   "zh": "交货",
+   "en": "delivery",
+   "vi": "giao hàng"
+  },
+  {
+   "zh": "交货期",
+   "en": "delivery date",
+   "vi": "thời hạn giao hàng"
+  },
+  {
+   "zh": "发货",
+   "en": "shipment",
+   "vi": "xuất hàng"
+  },
+  {
+   "zh": "到货",
+   "en": "arrival",
+   "vi": "nhập hàng"
+  },
+  {
+   "zh": "供应商",
+   "en": "supplier",
+   "vi": "nhà cung cấp"
+  },
+  {
+   "zh": "客户",
+   "en": "customer",
+   "vi": "khách hàng"
+  },
+  {
+   "zh": "独家代理",
+   "en": "exclusive agent",
+   "vi": "đại lý độc quyền"
+  },
+  {
+   "zh": "季度",
+   "en": "quarter",
+   "vi": "quý"
+  },
+  {
+   "zh": "提交",
+   "en": "submit",
+   "vi": "nộp"
+  },
+  {
+   "zh": "延迟",
+   "en": "delay",
+   "vi": "chậm trễ"
+  },
+  {
+   "zh": "增值税",
+   "en": "VAT",
+   "vi": "thuế GTGT"
+  },
+  {
+   "zh": "总额",
+   "en": "total amount",
+   "vi": "tổng số tiền"
+  },
+  {
+   "zh": "汇率",
+   "en": "exchange rate",
+   "vi": "tỷ giá"
+  },
+  {
+   "zh": "结算",
+   "en": "settlement",
+   "vi": "quyết toán"
+  },
+  {
+   "zh": "账期",
+   "en": "payment term",
+   "vi": "kỳ hạn thanh toán"
+  },
+  {
+   "zh": "逾期",
+   "en": "overdue",
+   "vi": "quá hạn"
+  },
+  {
+   "zh": "违约金",
+   "en": "penalty",
+   "vi": "tiền phạt"
+  },
+  {
+   "zh": "索赔",
+   "en": "claim",
+   "vi": "khiếu nại"
+  },
+  {
+   "zh": "库存",
+   "en": "inventory",
+   "vi": "tồn kho"
+  },
+  {
+   "zh": "仓储",
+   "en": "warehouse",
+   "vi": "kho bãi"
+  },
+  {
+   "zh": "物流",
+   "en": "logistics",
+   "vi": "hậu cần"
+  },
+  {
+   "zh": "运费",
+   "en": "freight",
+   "vi": "cước vận chuyển"
+  },
+  {
+   "zh": "海运",
+   "en": "sea freight",
+   "vi": "vận tải biển"
+  },
+  {
+   "zh": "空运",
+   "en": "air freight",
+   "vi": "vận tải hàng không"
+  },
+  {
+   "zh": "集装箱",
+   "en": "container",
+   "vi": "container"
+  },
+  {
+   "zh": "托盘",
+   "en": "pallet",
+   "vi": "pallet"
+  },
+  {
+   "zh": "装箱单",
+   "en": "packing list",
+   "vi": "phiếu đóng gói"
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading",
+   "vi": "vận đơn"
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "vi": "giấy chứng nhận xuất xứ"
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit",
+   "vi": "thư tín dụng"
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty",
+   "vi": "thuế quan"
+  },
+  {
+   "zh": "报关",
+   "en": "customs declaration",
+   "vi": "khai báo hải quan"
+  },
+  {
+   "zh": "清关",
+   "en": "customs clearance",
+   "vi": "thông quan"
+  },
+  {
+   "zh": "快递",
+   "en": "express delivery",
+   "vi": "chuyển phát nhanh"
+  },
+  {
+   "zh": "保修",
+   "en": "warranty",
+   "vi": "bảo hành"
+  },
+  {
+   "zh": "售后",
+   "en": "after-sales service",
+   "vi": "dịch vụ sau bán hàng"
+  },
+  {
+   "zh": "退款",
+   "en": "refund",
+   "vi": "hoàn tiền"
+  },
+  {
+   "zh": "退货",
+   "en": "return",
+   "vi": "trả hàng"
+  },
+  {
+   "zh": "批发",
+   "en": "wholesale",
+   "vi": "bán buôn"
+  },
+  {
+   "zh": "零售",
+   "en": "retail",
+   "vi": "bán lẻ"
+  },
+  {
+   "zh": "利润",
+   "en": "profit",
+   "vi": "lợi nhuận"
+  },
+  {
+   "zh": "成本",
+   "en": "cost",
+   "vi": "chi phí"
+  },
+  {
+   "zh": "预算",
+   "en": "budget",
+   "vi": "ngân sách"
+  },
+  {
+   "zh": "质检",
+   "en": "quality inspection",
+   "vi": "kiểm tra chất lượng"
+  },
+  {
+   "zh": "合格证",
+   "en": "certificate of conformity",
+   "vi": "giấy chứng nhận hợp quy"
+  },
+  {
+   "zh": "次品",
+   "en": "defective product",
+   "vi": "hàng lỗi"
+  },
+  {
+   "zh": "规格",
+   "en": "specification",
+   "vi": "quy cách"
+  },
+  {
+   "zh": "型号",
+   "en": "model",
+   "vi": "mẫu mã"
+  },
+  {
+   "zh": "样品",
+   "en": "sample",
+   "vi": "mẫu"
+  },
+  {
+   "zh": "包装",
+   "en": "packaging",
+   "vi": "đóng gói"
+  },
+  {
+   "zh": "说明书",
+   "en": "instructions",
+   "vi": "hướng dẫn sử dụng"
+  },
+  {
+   "zh": "保质期",
+   "en": "shelf life",
+   "vi": "hạn sử dụng"
+  },
+  {
+   "zh": "生产批号",
+   "en": "batch number",
+   "vi": "số lô"
+  },
+  {
+   "zh": "机场",
+   "en": "airport",
+   "vi": "sân bay"
+  },
+  {
+   "zh": "酒店",
+   "en": "hotel",
+   "vi": "khách sạn"
+  },
+  {
+   "zh": "预约",
+   "en": "reservation",
+   "vi": "đặt trước"
+  },
+  {
+   "zh": "收据",
+   "en": "receipt",
+   "vi": "biên lai"
+  },
+  {
+   "zh": "药店",
+   "en": "pharmacy",
+   "vi": "hiệu thuốc"
+  },
+  {
+   "zh": "医院",
+   "en": "hospital",
+   "vi": "bệnh viện"
+  },
+  {
+   "zh": "处方",
+   "en": "prescription",
+   "vi": "đơn thuốc"
+  },
+  {
+   "zh": "保险",
+   "en": "insurance",
+   "vi": "bảo hiểm"
+  },
+  {
+   "zh": "现金",
+   "en": "cash",
+   "vi": "tiền mặt"
+  }
+ ],
+ "postfix": []
+}

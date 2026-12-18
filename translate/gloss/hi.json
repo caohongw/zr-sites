@@ -1,0 +1,386 @@
+{
+ "pair": "zh+en|hi",
+ "terms": [
+  {
+   "zh": "发票",
+   "en": "invoice",
+   "hi": "चालान"
+  },
+  {
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "hi": "वाणिज्यिक चालान"
+  },
+  {
+   "zh": "付款",
+   "en": "payment",
+   "hi": "भुगतान"
+  },
+  {
+   "zh": "付款条件",
+   "en": "payment terms",
+   "hi": "भुगतान की शर्तें"
+  },
+  {
+   "zh": "预付款",
+   "en": "advance payment",
+   "hi": "अग्रिम भुगतान"
+  },
+  {
+   "zh": "合同",
+   "en": "contract",
+   "hi": "अनुबंध"
+  },
+  {
+   "zh": "报价",
+   "en": "quotation",
+   "hi": "कोटेशन"
+  },
+  {
+   "zh": "报价单",
+   "en": "quotation sheet",
+   "hi": "कोटेशन पत्र"
+  },
+  {
+   "zh": "报价有效期",
+   "en": "quotation validity",
+   "hi": "कोटेशन की वैधता"
+  },
+  {
+   "zh": "议价",
+   "en": "price negotiation",
+   "hi": "मूल्य वार्ता"
+  },
+  {
+   "zh": "折扣",
+   "en": "discount",
+   "hi": "छूट"
+  },
+  {
+   "zh": "佣金",
+   "en": "commission",
+   "hi": "कमीशन"
+  },
+  {
+   "zh": "订单",
+   "en": "order",
+   "hi": "ऑर्डर"
+  },
+  {
+   "zh": "采购订单",
+   "en": "purchase order",
+   "hi": "खरीद ऑर्डर"
+  },
+  {
+   "zh": "交货",
+   "en": "delivery",
+   "hi": "डिलीवरी"
+  },
+  {
+   "zh": "交货期",
+   "en": "delivery date",
+   "hi": "डिलीवरी तिथि"
+  },
+  {
+   "zh": "发货",
+   "en": "shipment",
+   "hi": "शिपमेंट"
+  },
+  {
+   "zh": "到货",
+   "en": "arrival",
+   "hi": "आगमन"
+  },
+  {
+   "zh": "供应商",
+   "en": "supplier",
+   "hi": "आपूर्तिकर्ता"
+  },
+  {
+   "zh": "客户",
+   "en": "customer",
+   "hi": "ग्राहक"
+  },
+  {
+   "zh": "独家代理",
+   "en": "exclusive agent",
+   "hi": "अनन्य एजेंट"
+  },
+  {
+   "zh": "季度",
+   "en": "quarter",
+   "hi": "तिमाही"
+  },
+  {
+   "zh": "提交",
+   "en": "submit",
+   "hi": "जमा करना"
+  },
+  {
+   "zh": "延迟",
+   "en": "delay",
+   "hi": "देरी"
+  },
+  {
+   "zh": "增值税",
+   "en": "VAT",
+   "hi": "मूल्य वर्धित कर"
+  },
+  {
+   "zh": "总额",
+   "en": "total amount",
+   "hi": "कुल राशि"
+  },
+  {
+   "zh": "汇率",
+   "en": "exchange rate",
+   "hi": "विनिमय दर"
+  },
+  {
+   "zh": "结算",
+   "en": "settlement",
+   "hi": "निपटान"
+  },
+  {
+   "zh": "账期",
+   "en": "payment term",
+   "hi": "भुगतान अवधि"
+  },
+  {
+   "zh": "逾期",
+   "en": "overdue",
+   "hi": "अतिदेय"
+  },
+  {
+   "zh": "违约金",
+   "en": "penalty",
+   "hi": "जुर्माना"
+  },
+  {
+   "zh": "索赔",
+   "en": "claim",
+   "hi": "दावा"
+  },
+  {
+   "zh": "库存",
+   "en": "inventory",
+   "hi": "स्टॉक"
+  },
+  {
+   "zh": "仓储",
+   "en": "warehouse",
+   "hi": "गोदाम"
+  },
+  {
+   "zh": "物流",
+   "en": "logistics",
+   "hi": "लॉजिस्टिक्स"
+  },
+  {
+   "zh": "运费",
+   "en": "freight",
+   "hi": "माल भाड़ा"
+  },
+  {
+   "zh": "海运",
+   "en": "sea freight",
+   "hi": "समुद्री माल ढुलाई"
+  },
+  {
+   "zh": "空运",
+   "en": "air freight",
+   "hi": "हवाई माल ढुलाई"
+  },
+  {
+   "zh": "集装箱",
+   "en": "container",
+   "hi": "कंटेनर"
+  },
+  {
+   "zh": "托盘",
+   "en": "pallet",
+   "hi": "पैलेट"
+  },
+  {
+   "zh": "装箱单",
+   "en": "packing list",
+   "hi": "पैकिंग सूची"
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading",
+   "hi": "बिल ऑफ लेडिंग"
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "hi": "उत्पत्ति प्रमाण पत्र"
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit",
+   "hi": "साख पत्र"
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty",
+   "hi": "सीमा शुल्क"
+  },
+  {
+   "zh": "报关",
+   "en": "customs declaration",
+   "hi": "सीमा शुल्क घोषणा"
+  },
+  {
+   "zh": "清关",
+   "en": "customs clearance",
+   "hi": "सीमा शुल्क निकासी"
+  },
+  {
+   "zh": "快递",
+   "en": "express delivery",
+   "hi": "एक्सप्रेस डिलीवरी"
+  },
+  {
+   "zh": "保修",
+   "en": "warranty",
+   "hi": "वारंटी"
+  },
+  {
+   "zh": "售后",
+   "en": "after-sales service",
+   "hi": "बिक्री के बाद सेवा"
+  },
+  {
+   "zh": "退款",
+   "en": "refund",
+   "hi": "धनवापसी"
+  },
+  {
+   "zh": "退货",
+   "en": "return",
+   "hi": "वापसी"
+  },
+  {
+   "zh": "批发",
+   "en": "wholesale",
+   "hi": "थोक"
+  },
+  {
+   "zh": "零售",
+   "en": "retail",
+   "hi": "खुदरा"
+  },
+  {
+   "zh": "利润",
+   "en": "profit",
+   "hi": "लाभ"
+  },
+  {
+   "zh": "成本",
+   "en": "cost",
+   "hi": "लागत"
+  },
+  {
+   "zh": "预算",
+   "en": "budget",
+   "hi": "बजट"
+  },
+  {
+   "zh": "质检",
+   "en": "quality inspection",
+   "hi": "गुणवत्ता निरीक्षण"
+  },
+  {
+   "zh": "合格证",
+   "en": "certificate of conformity",
+   "hi": "अनुरूपता प्रमाण पत्र"
+  },
+  {
+   "zh": "次品",
+   "en": "defective product",
+   "hi": "त्रुटिपूर्ण उत्पाद"
+  },
+  {
+   "zh": "规格",
+   "en": "specification",
+   "hi": "विशिष्टता"
+  },
+  {
+   "zh": "型号",
+   "en": "model",
+   "hi": "मॉडल"
+  },
+  {
+   "zh": "样品",
+   "en": "sample",
+   "hi": "नमूना"
+  },
+  {
+   "zh": "包装",
+   "en": "packaging",
+   "hi": "पैकेजिंग"
+  },
+  {
+   "zh": "说明书",
+   "en": "instructions",
+   "hi": "निर्देश"
+  },
+  {
+   "zh": "保质期",
+   "en": "shelf life",
+   "hi": "शेल्फ लाइफ"
+  },
+  {
+   "zh": "生产批号",
+   "en": "batch number",
+   "hi": "बैच संख्या"
+  },
+  {
+   "zh": "机场",
+   "en": "airport",
+   "hi": "हवाई अड्डा"
+  },
+  {
+   "zh": "酒店",
+   "en": "hotel",
+   "hi": "होटल"
+  },
+  {
+   "zh": "预约",
+   "en": "reservation",
+   "hi": "आरक्षण"
+  },
+  {
+   "zh": "收据",
+   "en": "receipt",
+   "hi": "रसीद"
+  },
+  {
+   "zh": "药店",
+   "en": "pharmacy",
+   "hi": "फार्मेसी"
+  },
+  {
+   "zh": "医院",
+   "en": "hospital",
+   "hi": "अस्पताल"
+  },
+  {
+   "zh": "处方",
+   "en": "prescription",
+   "hi": "पर्चा"
+  },
+  {
+   "zh": "保险",
+   "en": "insurance",
+   "hi": "बीमा"
+  },
+  {
+   "zh": "现金",
+   "en": "cash",
+   "hi": "नकद"
+  }
+ ],
+ "postfix": []
+}

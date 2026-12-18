@@ -1,0 +1,424 @@
+{
+  "pair": "zh+en|ja",
+  "terms": [
+    {
+      "zh": "发票",
+      "en": "invoice",
+      "ja": "請求書"
+    },
+    {
+      "zh": "付款",
+      "en": "payment",
+      "ja": "支払い"
+    },
+    {
+      "zh": "付款条件",
+      "en": "payment terms",
+      "ja": "支払条件"
+    },
+    {
+      "zh": "合同",
+      "en": "contract",
+      "ja": "契約書"
+    },
+    {
+      "zh": "报价",
+      "en": "quotation",
+      "ja": "見積書"
+    },
+    {
+      "zh": "订单",
+      "en": "order",
+      "ja": "注文書"
+    },
+    {
+      "zh": "交货",
+      "en": "delivery",
+      "ja": "納品"
+    },
+    {
+      "zh": "交货期",
+      "en": "delivery date",
+      "ja": "納期"
+    },
+    {
+      "zh": "供应商",
+      "en": "supplier",
+      "ja": "サプライヤー"
+    },
+    {
+      "zh": "客户",
+      "en": "customer",
+      "ja": "顧客"
+    },
+    {
+      "zh": "季度",
+      "en": "quarter",
+      "ja": "四半期"
+    },
+    {
+      "zh": "提交",
+      "en": "submit",
+      "ja": "提出する"
+    },
+    {
+      "zh": "延迟",
+      "en": "delay",
+      "ja": "遅延する"
+    },
+    {
+      "zh": "预付款",
+      "en": "advance payment",
+      "ja": "前払い"
+    },
+    {
+      "zh": "增值税",
+      "en": "VAT",
+      "ja": "消費税",
+      "jaAlt": [
+        "付加価値税"
+      ]
+    },
+    {
+      "zh": "总额",
+      "en": "total amount",
+      "ja": "合計金額"
+    },
+    {
+      "zh": "库存",
+      "en": "inventory",
+      "ja": "在庫"
+    },
+    {
+      "zh": "仓储",
+      "en": "warehouse",
+      "ja": "倉庫"
+    },
+    {
+      "zh": "物流",
+      "en": "logistics",
+      "ja": "物流"
+    },
+    {
+      "zh": "运费",
+      "en": "freight",
+      "ja": "運賃"
+    },
+    {
+      "zh": "关税",
+      "en": "customs duty",
+      "ja": "関税"
+    },
+    {
+      "zh": "报关",
+      "en": "customs declaration",
+      "ja": "通関手続き"
+    },
+    {
+      "zh": "保修",
+      "en": "warranty",
+      "ja": "保証"
+    },
+    {
+      "zh": "售后",
+      "en": "after-sales service",
+      "ja": "アフターサービス"
+    },
+    {
+      "zh": "退款",
+      "en": "refund",
+      "ja": "返金"
+    },
+    {
+      "zh": "退货",
+      "en": "return",
+      "ja": "返品"
+    },
+    {
+      "zh": "批发",
+      "en": "wholesale",
+      "ja": "卸売"
+    },
+    {
+      "zh": "零售",
+      "en": "retail",
+      "ja": "小売"
+    },
+    {
+      "zh": "利润",
+      "en": "profit",
+      "ja": "利益"
+    },
+    {
+      "zh": "成本",
+      "en": "cost",
+      "ja": "コスト"
+    },
+    {
+      "zh": "预算",
+      "en": "budget",
+      "ja": "予算"
+    },
+    {
+      "zh": "药店",
+      "en": "pharmacy",
+      "ja": "薬局"
+    },
+    {
+      "zh": "火车站",
+      "en": "railway station",
+      "ja": "駅"
+    },
+    {
+      "zh": "机场",
+      "en": "airport",
+      "ja": "空港"
+    },
+    {
+      "zh": "酒店",
+      "en": "hotel",
+      "ja": "ホテル"
+    },
+    {
+      "zh": "预约",
+      "en": "reservation",
+      "ja": "予約"
+    },
+    {
+      "zh": "结账",
+      "en": "checkout",
+      "ja": "会計"
+    },
+    {
+      "zh": "收据",
+      "en": "receipt",
+      "ja": "領収書"
+    },
+    {
+      "zh": "说明书",
+      "en": "instructions",
+      "ja": "説明書"
+    },
+    {
+      "zh": "保质期",
+      "en": "shelf life",
+      "ja": "賞味期限"
+    },
+    {
+      "zh": "型号",
+      "en": "model",
+      "ja": "型番"
+    },
+    {
+      "zh": "规格",
+      "en": "specification",
+      "ja": "仕様"
+    },
+    {
+      "zh": "样品",
+      "en": "sample",
+      "ja": "サンプル"
+    },
+    {
+      "zh": "包装",
+      "en": "packaging",
+      "ja": "梱包"
+    },
+    {
+      "zh": "生产日期",
+      "en": "manufacturing date",
+      "ja": "製造日"
+    },
+    {
+      "zh": "处方",
+      "en": "prescription",
+      "ja": "処方箋"
+    },
+    {
+      "zh": "抗生素",
+      "en": "antibiotic",
+      "ja": "抗生物質"
+    },
+    {
+      "zh": "保险",
+      "en": "insurance",
+      "ja": "保険"
+    },
+    {
+      "zh": "商业发票",
+      "en": "commercial invoice",
+      "ja": "商業送り状",
+      "jaAlt": [
+        "商業インボイス"
+      ]
+    },
+    {
+      "zh": "报价单",
+      "en": "quotation sheet",
+      "ja": "見積書"
+    },
+    {
+      "zh": "报价有效期",
+      "en": "quotation validity",
+      "ja": "見積有効期限"
+    },
+    {
+      "zh": "议价",
+      "en": "price negotiation",
+      "ja": "価格交渉"
+    },
+    {
+      "zh": "折扣",
+      "en": "discount",
+      "ja": "割引"
+    },
+    {
+      "zh": "佣金",
+      "en": "commission",
+      "ja": "手数料"
+    },
+    {
+      "zh": "采购订单",
+      "en": "purchase order",
+      "ja": "発注書"
+    },
+    {
+      "zh": "发货",
+      "en": "shipment",
+      "ja": "出荷"
+    },
+    {
+      "zh": "到货",
+      "en": "arrival",
+      "ja": "入荷"
+    },
+    {
+      "zh": "独家代理",
+      "en": "exclusive agent",
+      "ja": "独占代理店"
+    },
+    {
+      "zh": "汇率",
+      "en": "exchange rate",
+      "ja": "為替レート"
+    },
+    {
+      "zh": "结算",
+      "en": "settlement",
+      "ja": "決済"
+    },
+    {
+      "zh": "账期",
+      "en": "payment term",
+      "ja": "支払期限"
+    },
+    {
+      "zh": "逾期",
+      "en": "overdue",
+      "ja": "延滞"
+    },
+    {
+      "zh": "违约金",
+      "en": "penalty",
+      "ja": "違約金"
+    },
+    {
+      "zh": "索赔",
+      "en": "claim",
+      "ja": "クレーム"
+    },
+    {
+      "zh": "海运",
+      "en": "sea freight",
+      "ja": "海上輸送"
+    },
+    {
+      "zh": "空运",
+      "en": "air freight",
+      "ja": "航空輸送"
+    },
+    {
+      "zh": "集装箱",
+      "en": "container",
+      "ja": "コンテナ"
+    },
+    {
+      "zh": "托盘",
+      "en": "pallet",
+      "ja": "パレット"
+    },
+    {
+      "zh": "装箱单",
+      "en": "packing list",
+      "ja": "梱包明細書",
+      "jaAlt": [
+        "パッキングリスト"
+      ]
+    },
+    {
+      "zh": "提单",
+      "en": "bill of lading",
+      "ja": "船荷証券"
+    },
+    {
+      "zh": "原产地证",
+      "en": "certificate of origin",
+      "ja": "原産地証明書"
+    },
+    {
+      "zh": "信用证",
+      "en": "letter of credit",
+      "ja": "信用状"
+    },
+    {
+      "zh": "清关",
+      "en": "customs clearance",
+      "ja": "通関"
+    },
+    {
+      "zh": "快递",
+      "en": "express delivery",
+      "ja": "宅配便"
+    },
+    {
+      "zh": "质检",
+      "en": "quality inspection",
+      "ja": "品質検査"
+    },
+    {
+      "zh": "合格证",
+      "en": "certificate of conformity",
+      "ja": "適合証明書"
+    },
+    {
+      "zh": "次品",
+      "en": "defective product",
+      "ja": "不良品"
+    },
+    {
+      "zh": "生产批号",
+      "en": "batch number",
+      "ja": "製造番号"
+    },
+    {
+      "zh": "医院",
+      "en": "hospital",
+      "ja": "病院"
+    },
+    {
+      "zh": "现金",
+      "en": "cash",
+      "ja": "現金"
+    }
+  ],
+  "postfix": [
+    {
+      "bad": "請求書書",
+      "good": "請求書"
+    },
+    {
+      "bad": "四半期期",
+      "good": "四半期"
+    }
+  ]
+}
