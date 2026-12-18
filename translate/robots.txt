@@ -1,4 +1,4 @@
-# 自有域名绑定后生效；surge.sh 子域默认由平台 robots 覆盖为 Disallow: /
+# GitHub Pages 站点（caohongw.github.io/zr-sites），允许抓取
 User-agent: *
 Allow: /
-Sitemap: https://zr-translate.surge.sh/sitemap.xml
+Sitemap: https://caohongw.github.io/zr-sites/translate/sitemap.xml
